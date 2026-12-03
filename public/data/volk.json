@@ -2,7 +2,8 @@
  "date": "2026-12-03",
  "prevDate": "2026-12-02",
  "scans": [
-  "12:28"
+  "12:28",
+  "13:25"
  ],
  "items": [
   {
@@ -12,10 +13,11 @@
    "prevChg": 9.82,
    "prevVol": 70,
    "prevClose": 21.8,
-   "vol": 1672,
-   "price": 23.8,
-   "chg": 9.17,
-   "at": "12:28"
+   "vol": 1833,
+   "price": null,
+   "chg": null,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "3605",
@@ -24,22 +26,11 @@
    "prevChg": 9.57,
    "prevVol": 1611,
    "prevClose": 114.5,
-   "vol": 26458,
-   "price": 125.5,
-   "chg": 9.61,
-   "at": "12:28"
-  },
-  {
-   "code": "8996",
-   "m": "tse",
-   "name": "高力",
-   "prevChg": 9.91,
-   "prevVol": 1206,
-   "prevClose": 1220,
-   "vol": 8329,
+   "vol": 26521,
    "price": null,
    "chg": null,
-   "at": "12:28"
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "6925",
@@ -48,10 +39,11 @@
    "prevChg": 9.69,
    "prevVol": 1584,
    "prevClose": 141.5,
-   "vol": 9958,
-   "price": 141,
-   "chg": -0.35,
-   "at": "12:28"
+   "vol": 12277,
+   "price": 142,
+   "chg": 0.35,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "6282",
@@ -60,10 +52,24 @@
    "prevChg": 9.96,
    "prevVol": 4782,
    "prevClose": 38.1,
-   "vol": 27102,
-   "price": 36.2,
-   "chg": -4.99,
-   "at": "12:28"
+   "vol": 34958,
+   "price": 37.05,
+   "chg": -2.76,
+   "at": "12:28",
+   "lastCheck": "13:25"
+  },
+  {
+   "code": "8996",
+   "m": "tse",
+   "name": "高力",
+   "prevChg": 9.91,
+   "prevVol": 1206,
+   "prevClose": 1220,
+   "vol": 8359,
+   "price": null,
+   "chg": null,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "6550",
@@ -72,10 +78,11 @@
    "prevChg": 9.88,
    "prevVol": 299,
    "prevClose": 13.35,
-   "vol": 1395,
-   "price": 12.75,
-   "chg": -4.49,
-   "at": "12:28"
+   "vol": 1585,
+   "price": 12.9,
+   "chg": -3.37,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "8466",
@@ -84,10 +91,11 @@
    "prevChg": 9.97,
    "prevVol": 26,
    "prevClose": 16,
-   "vol": 82,
+   "vol": 84,
    "price": null,
    "chg": null,
-   "at": "12:28"
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "4909",
@@ -96,10 +104,11 @@
    "prevChg": 9.89,
    "prevVol": 1350,
    "prevClose": 35,
-   "vol": 3152,
-   "price": 34.35,
-   "chg": -1.86,
-   "at": "12:28"
+   "vol": 3710,
+   "price": 35.25,
+   "chg": 0.71,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "6114",
@@ -108,10 +117,11 @@
    "prevChg": 10,
    "prevVol": 138,
    "prevClose": 19.8,
-   "vol": 292,
-   "price": 21.4,
-   "chg": 8.08,
-   "at": "12:28"
+   "vol": 341,
+   "price": 21.5,
+   "chg": 8.59,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "6140",
@@ -120,10 +130,11 @@
    "prevChg": 9.91,
    "prevVol": 12924,
    "prevClose": 38.25,
-   "vol": 27340,
-   "price": 40.1,
-   "chg": 4.84,
-   "at": "12:28"
+   "vol": 29820,
+   "price": 39.1,
+   "chg": 2.22,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "2367",
@@ -132,10 +143,11 @@
    "prevChg": 9.94,
    "prevVol": 53922,
    "prevClose": 45.35,
-   "vol": 93557,
-   "price": 45.5,
-   "chg": 0.33,
-   "at": "12:28"
+   "vol": 106554,
+   "price": 46.1,
+   "chg": 1.65,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "4744",
@@ -144,10 +156,11 @@
    "prevChg": 9.89,
    "prevVol": 348,
    "prevClose": 30,
-   "vol": 537,
-   "price": 30,
-   "chg": 0,
-   "at": "12:28"
+   "vol": 605,
+   "price": 30.45,
+   "chg": 1.5,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "7584",
@@ -156,10 +169,11 @@
    "prevChg": 9.95,
    "prevVol": 409,
    "prevClose": 48.6,
-   "vol": 570,
-   "price": 44,
-   "chg": -9.47,
-   "at": "12:28"
+   "vol": 615,
+   "price": null,
+   "chg": null,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "5457",
@@ -168,46 +182,11 @@
    "prevChg": 9.92,
    "prevVol": 14424,
    "prevClose": 32.7,
-   "vol": 17508,
-   "price": 32.1,
-   "chg": -1.83,
-   "at": "12:28"
-  },
-  {
-   "code": "4577",
-   "m": "otc",
-   "name": "達航科技",
-   "prevChg": 9.88,
-   "prevVol": 533,
-   "prevClose": 85.6,
-   "vol": 613,
-   "price": null,
-   "chg": null,
-   "at": "12:28"
-  },
-  {
-   "code": "6443",
-   "m": "tse",
-   "name": "元晶",
-   "prevChg": 9.9,
-   "prevVol": 53218,
-   "prevClose": 28.85,
-   "vol": 59941,
-   "price": 28.85,
-   "chg": 0,
-   "at": "12:28"
-  },
-  {
-   "code": "4526",
-   "m": "tse",
-   "name": "東台",
-   "prevChg": 9.92,
-   "prevVol": 28416,
-   "prevClose": 42.65,
-   "vol": 30452,
-   "price": 42.55,
-   "chg": -0.23,
-   "at": "12:28"
+   "vol": 20015,
+   "price": 32.05,
+   "chg": -1.99,
+   "at": "12:28",
+   "lastCheck": "13:25"
   },
   {
    "code": "4533",
@@ -216,10 +195,86 @@
    "prevChg": 10,
    "prevVol": 13530,
    "prevClose": 33.55,
-   "vol": 14111,
-   "price": 33.4,
-   "chg": -0.45,
-   "at": "12:28"
+   "vol": 18600,
+   "price": 34.6,
+   "chg": 3.13,
+   "at": "12:28",
+   "lastCheck": "13:25"
+  },
+  {
+   "code": "4526",
+   "m": "tse",
+   "name": "東台",
+   "prevChg": 9.92,
+   "prevVol": 28416,
+   "prevClose": 42.65,
+   "vol": 36590,
+   "price": 43.2,
+   "chg": 1.29,
+   "at": "12:28",
+   "lastCheck": "13:25"
+  },
+  {
+   "code": "6443",
+   "m": "tse",
+   "name": "元晶",
+   "prevChg": 9.9,
+   "prevVol": 53218,
+   "prevClose": 28.85,
+   "vol": 68495,
+   "price": 29.05,
+   "chg": 0.69,
+   "at": "12:28",
+   "lastCheck": "13:25"
+  },
+  {
+   "code": "6609",
+   "m": "otc",
+   "name": "瀧澤科",
+   "prevChg": 10,
+   "prevVol": 3692,
+   "prevClose": 46.2,
+   "vol": 4358,
+   "price": 48.2,
+   "chg": 4.33,
+   "at": "13:25"
+  },
+  {
+   "code": "4577",
+   "m": "otc",
+   "name": "達航科技",
+   "prevChg": 9.88,
+   "prevVol": 533,
+   "prevClose": 85.6,
+   "vol": 617,
+   "price": 94.1,
+   "chg": 9.93,
+   "at": "12:28",
+   "lastCheck": "13:25"
+  },
+  {
+   "code": "8024",
+   "m": "otc",
+   "name": "佑華",
+   "prevChg": 9.57,
+   "prevVol": 174,
+   "prevClose": 10.3,
+   "vol": 196,
+   "price": 11.25,
+   "chg": 9.22,
+   "at": "13:25"
+  },
+  {
+   "code": "6870",
+   "m": "otc",
+   "name": "騰雲",
+   "prevChg": 9.98,
+   "prevVol": 1223,
+   "prevClose": 606,
+   "vol": 1227,
+   "price": 660,
+   "chg": 8.91,
+   "at": "13:25"
   }
  ]
 }
