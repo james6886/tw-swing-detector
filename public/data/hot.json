@@ -1,782 +1,165 @@
 {
- "date": "2026-12-03",
- "scanTime": "16:57",
- "total9": 107,
+ "date": "2026-12-04",
+ "scanTime": "23:52",
+ "total9": 43,
  "items": [
   {
-   "code": "6190",
-   "name": "萬泰科",
+   "code": "6690",
+   "name": "安碁資訊",
    "m": "otc",
    "chg": 10,
-   "price": 79.2,
-   "value": 1596196800,
+   "price": 280.5,
+   "value": 128749500,
    "news": [
     {
-     "title": "【10:47 即時新聞】萬泰科(6190)股價亮燈漲停，低軌衛星題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWNaOEFHQjVYOTdEVnBWY2NMdDNYaXdOMl9OUXVnaUJrQmM1S3pfSV9vU3drRm90elMwSFFYbHVBeE1Wc0RFVVozT1lLNnJQMWppbUFNcXVaU2FZa1dXam9hRmdiYTFYbndsWERUcE9nd1lBWExFd1BVb1VfUlBCeUhnUnhST1B5V0h0X0FR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:47:25.000Z",
-     "score": 2,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6683",
-   "name": "雍智科技",
-   "m": "otc",
-   "chg": 10,
-   "price": 869,
-   "value": 481426000,
-   "news": [
-    {
-     "title": "【12:26 即時新聞】雍智科技(6683)股價走強，檢測族群多頭氣氛延續",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFN2STdidWIxTDNzWW9VUW1TbWYwWEg5dm5LTDA4YkZrUWQxZEtib1NpcTZPTko5MDhKeHZHc3dMR2x1UDJJQ09Ibks5X0pKQ0toNFpOUmpFV1JvOFUxZ1VJbTVfUEtCcmVRVXZZelFCdF9jQ0szdUl6MzZFR2tpcng3T3I1V2hQQkpUdktB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:27:22.000Z",
-     "score": 0,
-     "themes": [
-      "檢測"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3022",
-   "name": "威強電",
-   "m": "tse",
-   "chg": 9.99,
-   "price": 74.9,
-   "value": 168000700,
-   "news": [
-    {
-     "title": "【11:47 即時新聞】威強電(3022)亮燈漲停，盤中聚焦AI實體應用與網通資安",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcG1DR1ZicXFVNmhRZ1pjVkJ4dENXSG9ISnpmUkplWV85R2ttT0FIN2ZSVGlxY1dvcTl1a0NNSTFacVlaS3VPSjZIS2FLVGltQjh3S0JEWVFNNWhWbHNBbXUySXdwcmZUYk5vN003YnRQamg1OU02VkJ0VVlpdGRHYUg1WDN3dC0zdEZiRFFn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:47:20.000Z",
-     "score": 2,
-     "themes": [
-      "網通"
-     ]
-    },
-    {
-     "title": "威強電 攜手超微布局人形機器人(經濟日報，無內文)",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnWk1DOV9LU2ZUclZoVjhrZ3c0ZVZVcmMwTko2UWpSSW9GZVdHajZmbFgtRWFhNV9KQUNpSzZSQUVhY09QTVJTMTlWd2pqdnEtel9yRWhidkk?oc=5",
+     "title": "【即時新聞】安碁資訊(6690)強攻漲停，這「5檔概念股」買氣爆棚同步飆升！",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hbDg0XzRQelNkQnkzMmRWX3Jtd2l3MHUzUkY5MkxYZmtQUzB5VnRpNXpsaGh2aTc1NElGem5IeUt2WmQtRVhJa2hCV1ZKbWxnS3BzbEdIRGQ?oc=5",
      "source": "CMoney",
-     "pub": "2026-12-03T00:32:09.000Z",
-     "score": 0,
+     "pub": "2026-12-04T03:38:39.000Z",
+     "score": 3,
      "themes": [
-      "機器人",
-      "人形機器人"
+      "5檔"
      ]
     },
     {
-     "title": "財訊快報：威強電邊緣AI/網路資安業務躍升，明年攻擊力道延續，將穩健成長",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFNoMjJkYmhGZ1pDVS1KeUJVVENTdVRQZXpzR1dXTVdRcjNad29LbzB5dEtWblEwb3ZzbWo4WEJWN1U4YVFfSzlEelhhX2RON0FybXcxcHhhX0tfQTlSandpLXNPd3VHbVc0QkdnblMwendSc1cybVZ3VEhBcEJaYU9iWktJUGRB?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T00:00:00.000Z",
-     "score": 2,
-     "themes": [
-      "邊緣AI"
-     ]
-    },
-    {
-     "title": "威強電看好資安與邊緣AI成長動能 力拚切入美系大廠供應鏈| 信傳媒",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yLUd0NGdDMVg2NFFxM1hlOTFpd0U1bEVPNzcyM2tMMEZVUkl3TkFacHkyY2RRSndYME1TaE1hbnZYVF9WamRlVWkzRjFOdlBoZmRxcHluWlZFb0t3aXhnbDg0a3g1cVRudV9DN3p4SHA0V2kw?oc=5",
-     "source": "LINE TODAY",
-     "pub": "2026-12-02T23:17:22.000Z",
-     "score": 2,
-     "themes": [
-      "邊緣AI"
-     ]
-    },
-    {
-     "title": "【即時新聞】威強電法說會釋出明年展望訂單掌握度高，並攜手超微切入人形機器人領域！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYjZjdGFtOHNid2xEMDJlczZWcllJSkxET1pHYVVIRUM1aGdTRUpyX05ZNUpqZFhETThReGxwRHktQlBlUW9oTmJzOGU2NTZzcWtkT2hNY1F1NFJ2akVSdEpUdkFoVFdER09oajNZSkVqZ2NjclJaYlluVS1HZUdSMWhLbVRMdjRsU3ozVHdyQU0?oc=5",
+     "title": "【即時新聞】安碁資訊(6690)強攻漲停，這「5檔概念股」買氣爆棚同步飆升！",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd29iaWpVZmNDNm1ocnZQalBIcjItcUM3NzhUSW50QUJpbmxuaG1scFpMVlU2VnhvVXJQblNkcmhLSEQ3bkY5SXNJQU12Nk0tZG9KOGd3cjU5c0N2dGFyUGxReFZlYzA0eWhNLUtXUmprRUk1QktTMmJad1FxQ3haSG1xajNrTFVlQlAxTTVNemc?oc=5",
      "source": "CMoney投資網誌",
-     "pub": "2026-12-02T22:00:59.000Z",
-     "score": 0,
+     "pub": "2026-12-04T03:38:36.000Z",
+     "score": 3,
      "themes": [
-      "機器人",
-      "人形機器人"
-     ]
-    },
-    {
-     "title": "威強電法說報喜：在手訂單能見度高，聯手AMD攻人形機器人2027年送樣",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3QkdOZlBJd3BrQVQ4T0lYWFBqX1JOTnB4NTRpVzZLc3l3UG9RYlcwUmZmV0ZlOW1lbDF2bkxvZVVENExpZlgxNzZEc1pZdGRRSkdyNmtDazVzaV9Kb2NWWjNtUHlIUW5hVlNOMkJuMFVnX2hHR3YxWW5R?oc=5",
-     "source": "BigGo 財經",
-     "pub": "2026-12-02T18:16:00.000Z",
-     "score": 2,
-     "themes": [
-      "機器人",
-      "人形機器人"
+      "5檔"
      ]
     }
    ]
   },
   {
-   "code": "3167",
-   "name": "大量",
+   "code": "6919",
+   "name": "康霈*",
    "m": "tse",
-   "chg": 9.99,
-   "price": 738,
-   "value": 3811770000,
+   "chg": 10,
+   "price": 75.9,
+   "value": 862755300,
    "news": [
     {
-     "title": "【09:40 即時新聞】大量(3167)亮燈漲停，AI高階PCB設備與檢測題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVA1WWNidUh1MnFqX21QRWFzR09aME1ZTWpycmhjeXpLd0tLR0N6Y0dTNmhLZzVpcm9iUzQzVHRGR1o3b1NacDh0TjFjdHRzd0dMcGthT2FwUncybkI1eDBkTHZrNFV2X0p5NWhuc0QyRzljd3lqYm5iN2I0NHIwczNUdHlhMlJzMHFqSlpn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:40:47.000Z",
+     "title": "6919 康霈* - 【最新消息】減脂新藥三期報喜，「新藥研發廠」漲停創30日高！ - 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rUXJlblRURnlLNnh6YW9XdUNTM1FjZmgxOWlmdHVyYjdBeGZzLWdveVZ1ekhnMDZXNmdPNE1vdTFkNzYyMFR4dlNyM3ZfMEdEcVZFNmNfczI?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T11:47:26.000Z",
      "score": 2,
      "themes": [
-      "PCB",
-      "設備"
+      "新藥"
      ]
-    }
-   ]
-  },
-  {
-   "code": "7765",
-   "name": "中華資安",
-   "m": "tse",
-   "chg": 9.99,
-   "price": 369,
-   "value": 1040949000,
-   "news": [
+    },
     {
-     "title": "【即時新聞】中華資安(7765)強攻漲停，這「3檔概念股」獲大戶卡位買氣爆棚！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXF2TTlzTGVNZWtYM2g5YmpMU1RWZXUwVVE0Y19wRUFLUkNDd0g2V3dFc0xPVGo4c0c1UE56LTZPcXVBQkJGTlVGTi03TjBNRWpNTjg3d05sTzBoZGVQeHRjbDlYbGFGSEQ1UDYtUVhrOFkxdUZVTmxqQUFlbHBpYVFnMUFBMXRhXzhUM3gxMDc?oc=5",
+     "title": "康霈（6919）減脂新藥雙三期開始給藥，何時能看出療效？",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMHBsTkZ6VldUWHVQd21mTzNNX29pd0VFRFFvVU1RSG9yVjBPYlV3Ukg5bmhYemNIOXpJM3ZXby00cnRVWVlRcm9Yc1ZCX0tmYjNHa3ZEUjV5VHBlS21GRXpiYzVUQQ?oc=5",
+     "source": "口袋證券",
+     "pub": "2026-12-04T05:26:01.000Z",
+     "score": 0,
+     "themes": [
+      "新藥"
+     ]
+    },
+    {
+     "title": "【即時新聞】康霈*(6919)減脂新藥傳捷報攻漲停，這「3檔概念股」買氣同步引爆！",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkdNZTA5Nk5zVlJWUzNGQVNocExpU1dkM0w5NF91WVIyU01hbzhzNzJLNTNfcFdyOC1ObXQzY2xtRi14aHUxR1ZnUGwtdWtTT1lzbnY3c2lWQUhRUDZJY1VDM0ZRQnRZTnIta3dJMC1pc2NRMU55T2hDNFAwMWQ4TVZ6bEpwQ29PX1p3NmVvMGI?oc=5",
      "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:21:37.000Z",
+     "pub": "2026-12-04T03:18:43.000Z",
      "score": 2,
      "themes": [
+      "新藥",
       "3檔"
      ]
-    }
-   ]
-  },
-  {
-   "code": "3163",
-   "name": "波若威",
-   "m": "otc",
-   "chg": 9.98,
-   "price": 441,
-   "value": 2373021000,
-   "news": [
+    },
     {
-     "title": "【即時新聞】波若威受惠邁威爾財測亮眼強勢漲停，光通訊族群全面反彈上攻",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVllYlpPSUFQVlJDcjFLN3JtbTZIcXdOLVpkcmdVaTZ0bnlfLS02ZkF1NElvVXdMMXZlcFZ4V0cyX3pwU3RSQVJ1eTFtYU9hZC1vTVVSSmNtRlZmQVFPaVV4ZDNJT0NiNjFnZkVwUnpkX0I2a1dWU1dpSTZIM2tLSFpOSEhzVjBjb3lxNUs0X2M?oc=5",
+     "title": "【即時新聞】康霈最新減脂新藥報捷亮燈漲停，減脂達40%吸引法人狂掃！",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3JnVXRpWTlvUXZIbnRZYjZtQmx0b1BSVGFuY2wwZGtYT3Vic25lVzh1dVNRV1NGQVhEaUV5M1FfcGk0S25mZjg1WDhSdGhqQmdQVVNUNGVrVzlpQ3dGNWRCWmNBWHFLcDNKNDVWWnNLQk1oWDNtSm10c0U1dDRpQllfVENFRkJQZVJrbGV0ZTk?oc=5",
      "source": "CMoney投資網誌",
-     "pub": "2026-12-03T07:57:16.000Z",
-     "score": 3,
-     "themes": [
-      "光通訊"
-     ]
-    },
-    {
-     "title": "【12:30 即時新聞】波若威(3163)盤中近一成走強，光通訊與CPO題材續成焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVo0d0kzWmlydUxhejdsbWhKYlhBZEFGQkpEeXE1dDRNSDlnZGVVYXU1VGdzVllEbmNvRUtDcllYNFpZZ1RFTzlOSDhXWGNiMnBRX01MZjVNbjJGRHRIY0FhUThzVFdoem9POExWeS01VWV1bFNyQkxrRUZzZW5SSHQ0QUE5WUlndnJtOEFB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:30:42.000Z",
-     "score": 0,
-     "themes": [
-      "光通訊",
-      "CPO"
-     ]
-    },
-    {
-     "title": "矽光子紅通通！「這檔」週拉3根帶聯亞、華星光等5檔漲停 波若威大漲9%",
-     "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNQWpjR09XcDN3S0lyZEVXZkxQV0xQZWVMZXFyVmcxQmsyX29aTGFqNU9LY3dSaFNZUVNzRXBCZkwtM2xiNDRGaXpCR3dVTllNZXFPZVdlUy1CYmdycXZOUVNjdlptcndnSWtVb1lWOFFIR1hIdDhmbDhMb3hkeEVpczhGR0U0bU5TZkJCNVJPME5rUGhIc0VKS18wTlRZcGJTNDNxU19heUNDS1ZZck1hdkJNVHlwYWVKMy05VkFlb2xIMjdKaVo3UmhDQmUydDhEMW9YUHBsYWQ0UWEyQmpWYlR2LUdlVHhqbEdlLWsyR3JkMW1NZlk5UGJqams3Tzdlc3JkXzVERkhOWTM2blBWSnJBZXBRZndIeVZYemlFT3JRSEZsbDByWG5wWGxzdjgwd3gxQ1VtOWw3d1A4T3d4bmN0MEpZSU9EYUN5WUxlLTJwdUIxdzV6dE9sMnpzd0FCVW9uZUVmOER6OWNxQWswQVNhRk8zOUdzaExzME81cl9taDBEUVp1c0hKQWtkOTU1Q0ZpekFxNC1FV1dP?oc=5",
-     "source": "Yahoo股市",
-     "pub": "2026-12-03T03:14:44.000Z",
+     "pub": "2026-12-04T02:30:13.000Z",
      "score": 2,
      "themes": [
-      "矽光子"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6697",
-   "name": "東捷資訊",
-   "m": "otc",
-   "chg": 9.98,
-   "price": 66.1,
-   "value": 180849599.99999997,
-   "news": [
-    {
-     "title": "6697 東捷資訊- 〈焦點股〉多檔資安股齊亮漲停燈新主流族群逐漸成形- 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pX05wTnQwYlpuMng4Y0tXTl9NNEVhYUNHNndSX0lGTHpvQ3VTdml5SEZnanpzZjhhTTFxMUN5a0ctNTY1ZTBYYzZKZHYydzZqbkRWWWtuSWY?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T02:53:48.000Z",
-     "score": 1,
-     "themes": [
-      "漲停燈新主流"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "1815",
-   "name": "富喬",
-   "m": "otc",
-   "chg": 9.96,
-   "price": 132.5,
-   "value": 12536355000,
-   "news": [
-    {
-     "title": "玻纖布+衛星股一同飆高！「PCB大廠」與富喬亮燈爆出17萬 台玻逼近70元飆22.9萬張",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cmZiNEhfdGNraGUxT2owRXlQYjUyME1QTWtpZmVrSkJqVWQ3eXozc3NoaDdaUDZGQmtfb1hLeXVnUUlRWXAxZzFiRQ?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T05:13:00.000Z",
-     "score": 2,
-     "themes": [
-      "衛星",
-      "PCB"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2492",
-   "name": "華新科",
-   "m": "tse",
-   "chg": 9.96,
-   "price": 270.5,
-   "value": 3275484500,
-   "news": [
-    {
-     "title": "被動元件股大漲原因？華新科、信昌電、禾伸堂全漲停，國巨漲逾半根…要買誰好「先看外資風向球」",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTdkX214LWo0QTB1Mmc5Z2c2QmhQUndQOU16N0JLWXVBODJZWnR3bjQtMWdLT09mT1pKLWhHbk1aVXFkdnI2M3dFYnFHTnlaa0l1MWhycV9wVGttU2F2aW52YW1sbWM2RUxCSFNyMGRNQkJza0o5SnpmcnAtNXhRYg?oc=5",
-     "source": "今周刊",
-     "pub": "2026-12-03T04:14:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
+      "新藥"
      ]
     },
     {
-     "title": "華新科強勢亮燈漲停！股民喊衝300元 被動元件行情再受矚目",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTMEZFTC1FMnlEZGdVVXRhNnBQZTRVUkxIUG1jdlJ2ZnlKOHY5UDhyRm1OUFF6XzN4alBpdjNnNUNzQXVUdXJnVkpVbTg?oc=5",
-     "source": "聚財網",
-     "pub": "2026-12-03T03:56:26.000Z",
-     "score": 3,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "華新科強勢亮燈漲停！股民喊衝300元 被動元件行情再受矚目",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xN1o4VFlvQmhIeVdZM21CelFTY3FWeDkxWHI2TjhUZVBveFczbTFFb3EwRjI5dmp6Z0lmY2NRWDZrcEIzbG5tWnNyRWx6SmticGFfTXVSSjJON2ZSc1Q40gFkQVVfeXFMT2lxcmFmbUJKOGxqZDBsemRYd1k4elRqRnVGV3RUbmR1Z19LRkhINTlwQWl6MXI2X045cExrbDhYNk42OUMtNloxYW9FWUNxeHd3LVhyOUFoc1dCRWE0c0oxTVl5Sw?oc=5",
-     "source": "自由財經",
-     "pub": "2026-12-03T03:46:54.000Z",
-     "score": 3,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "【即時新聞】華新科(2492)亮燈鎖死破萬張，這「4檔概念股」買盤全面沸騰！",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wajdhYTdZWFNkNHlQZml0dmFzT1gyNVJSZWNDcWdqZFBlZkEwUGxicW52d201WkdwN2RIRTdDU0hCNWs5Y3E4a1dxY2NxM3MwdlROY1hCY2RiWjJjbjVBTU16bXFnZW8?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:30:10.000Z",
-     "score": 1,
-     "themes": [
-      "4檔"
-     ]
-    },
-    {
-     "title": "【即時新聞】華新科(2492)亮燈鎖死破萬張，這「4檔概念股」買盤全面沸騰！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYW9ONzl1US0yeHdzMWMxRWlGOG5lQXFKSFVLRjBScUFtb05FczJITW45Mmo4TEVLZ1pySmd1bDh4UWFIRmxuT3I4Q3VMMTIwWGFOU1cxLUpYdEFXMndsTzBRNHU2VkgzcG5Dc19QZFE1R3phNDhWTFJuR1FGSXF4NmpEWFlBUVNGX2RlX1lmTl8?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:30:09.000Z",
-     "score": 1,
-     "themes": [
-      "4檔"
-     ]
-    },
-    {
-     "title": "《熱門族群》被動元件漲價點火 華新科、禾伸堂等多檔漲停",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSlVkeXNSMmZpb0wtLU5xSndPRm5iSlc1Y2dXZWJ2SjBKQkN5cDZrSExPZ1lrRi1xNnJmTXJ3eXJUWktEaldsZTl4ajZUTUdQM0dLWFBOZDN1b2R5eEVlbEtGbFZyalFkOS03aGtHLVRPdE9ncFEzWU5waXZocEJ3SXVHYWhjMUtF?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T03:21:00.000Z",
-     "score": 1,
-     "themes": [
-      "被動元件",
-      "熱門"
-     ]
-    },
-    {
-     "title": "被動元件族群強攻！禾伸堂、華新科、信昌電今漲停",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GR3c4NEtFWVRDQXpiaWtnU09OcDVaOUZkSjFPR3YwelhHcnRlT29YcHlxRGFxS2FyNmtjOEtyc0VkMngyM3g4bWg4eGVOQUE?oc=5",
-     "source": "TVBS",
-     "pub": "2026-12-03T02:58:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "【即時新聞】華新科爆量直奔漲停270.5元，被動元件這檔也亮燈還能追？",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TdGN0NFNNXzk5czNGaUstYzFpU25OejRCRDRDalY3TTAzZkdReUl5RUdxOHphclRjZ0NDQ1hhUkExRURFT1cxd1RyWnItM0V6N1BpX1FMZTc?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T02:36:22.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3324",
-   "name": "雙鴻",
-   "m": "otc",
-   "chg": 9.96,
-   "price": 983,
-   "value": 7892507000,
-   "news": [
-    {
-     "title": "〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力 漲停打開拚站回月線",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kT21VVUxSZVhFd1ZEc2hvS2RtbVFYNFBkbEswd3hLTlprd21ONjh3VzF6MUNISWluS2RHcTQ1REVVNGxCQzRMTXdtQTV5RUptVWgyTmxIeTRWS3I2V0owbkJ1bXQ?oc=5",
-     "source": "TradingView",
-     "pub": "2026-12-03T05:26:49.000Z",
-     "score": 1,
-     "themes": [
-      "ASIC",
-      "SiC"
-     ]
-    },
-    {
-     "title": "3324 雙鴻- 〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力漲停打開拚站回月線- 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xZjA2UkJBYTJfSzBoTExncmdERHZyQzFPZ0h5TE15YkNrU2c5SXlxZl9BSW5USU10YkFYOFdRXzB6ZUlCWnp1Y3lOTFpVejNsLWNKZ3RQNGo?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T04:54:52.000Z",
-     "score": 1,
-     "themes": [
-      "ASIC",
-      "SiC"
-     ]
-    },
-    {
-     "title": "〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力 漲停打開拚站回月線",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RLVpBOWtKRXB5N2d1UzdRdU5YLUE1X1dwWlphdjJhUG1kWTYta0cya1Nxd2lTRFhGcnJUMmNtSnpJcnAwQWJFa0NsZUR5S2ZFdGlwQ1RmdVFXTGM3bi1IbW02X2pRdw?oc=5",
-     "source": "TradingView",
-     "pub": "2026-12-03T04:26:00.000Z",
-     "score": 1,
-     "themes": [
-      "ASIC",
-      "SiC"
-     ]
-    },
-    {
-     "title": "焦點股》雙鴻：AI散熱買氣續強 股價大漲",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Wdkd2NUt4VlE0dmdJdXZERkFSRTltdlBRYjk4eDIwZDhLSXNCRHBJZ1lDZm9BT0JWSDYtSWFaVE1jX2t4eU9Na0QxREhZaS0xNnJQR2ZSNjFrLVNJTVRr0gFkQVVfeXFMT0V3TGhGX3dsVDhOQ1VjVHZWTy1sZ2I0Qy0xenhDUFJTNllEbXd2LUl1TWdnOWtBQWplR1gzWEZ4U2RsMS1fb0dXdHRzRUhLUm9tcVpvU3NUcnhLMDdQTlJ0WDRfTw?oc=5",
-     "source": "自由財經",
-     "pub": "2026-12-03T03:42:50.000Z",
-     "score": 1,
-     "themes": [
-      "散熱"
-     ]
-    },
-    {
-     "title": "【10:37 即時新聞】雙鴻(3324)亮燈漲停，盤中買盤鎖定AI散熱題材",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbHFnbEdnNGJkMHFnak4yZ25xS3EwbWJxLXpXN0hWVHA4bGtvRHBSdU80aUlOUU5mZzR6SVlKZ09NazktT0ZnaWRlTC16d3BpeTYzSndfRTNQYXlmaUVlVkVfOU1hQzVCeHItMHplb2RKZW9DMXNOd0pPZTJWRmYtX2tMdWdicG9tbFdyN3p3?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:37:28.000Z",
-     "score": 2,
-     "themes": [
-      "散熱"
-     ]
-    },
-    {
-     "title": "花旗喊價1800元也救不了！雙鴻、健策跌停 散熱股殺成一片",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uNEVsMjI4WTdIQ09iZGZvZjQtdjNkcEtpTlVuTWpVVXV2OWp5Wi1LQkZMODY3S0NsdWdZU1BIZXI1cWpXTHVRcGNUZDU?oc=5",
-     "source": "聚財網",
-     "pub": "2026-12-02T21:14:23.000Z",
-     "score": -1,
-     "themes": [
-      "散熱"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2328",
-   "name": "廣宇",
-   "m": "tse",
-   "chg": 9.95,
-   "price": 43.65,
-   "value": 186341850,
-   "news": [
-    {
-     "title": "2328 廣宇- 【即時新聞】廣宇攜手3M研發光通訊技術，AI帶動光模組升級商機爆發！ - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16WGVwbmwtMnlDUHNKbVJ1WlJCMHdEWXBwTWd4anZ1cE9fVExHQnNJVmw4cDFDd29Sck1hTEpTU2JHcEVDcDAxazRNMTA1Z3F0T3AyYW1JMzE?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T07:55:14.000Z",
-     "score": 0,
-     "themes": [
-      "光通訊"
-     ]
-    },
-    {
-     "title": "【即時新聞】廣宇攜手3M研發光通訊技術，AI帶動光模組升級商機爆發！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZl9yenlwTzNDMmVndjgtRDc4WS1zUDdzT2pXUHBVWTRuWFZ6LU5KLUZnTHJQUHozUUd4VU90MzRteFdUaWpmbE1pM2VwdjhGdFZ5Z2dkZDY2S01iMXQyeVdtNFBWd0RRMkVHa0hrRXFNU2VDZHlTRXVZT3kwY2VZTG9zMmo0R0s1X2ZCVExqRWE?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T07:55:12.000Z",
-     "score": 0,
-     "themes": [
-      "光通訊"
-     ]
-    },
-    {
-     "title": "【12:47 即時新聞】廣宇(2328)亮燈漲停，AI與光通訊題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2RKMTNTUThTTk55Y3RhNkJJRERhOXZ6b2VVamRnZlcydUJQZlplR3oxNWY1TWdBejc3T05vOGFXdXdBT1dTTTBWYW5VMmFBVzExWmxBYlNUWkg2SHFoVUYwbS1GS0xKcEM4QnFPMWlsV2tjTWZ2T3p5dXAyZnpFbjBxaFpCNHB3RURUR2RB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:47:22.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3162",
-   "name": "精確",
-   "m": "otc",
-   "chg": 9.95,
-   "price": 60.8,
-   "value": 159782400,
-   "news": [
-    {
-     "title": "【09:43 即時新聞】精確(3162)亮燈漲停，衛星通訊題材帶動股價急攻",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUVteUlBWjVZOVhGalh0WS0wWHZNYUlYNFNfNWFNdklQTGxEN2F4UG8zZEZVZllVdWtfVHJpYkFBbnhpUlkybWlWcVJpaWgzemtmM2ZIclhOWkh6NEpfRGh3dUY2T3hkVXRRdGRVa2lDSFUxWVZYbU5jRmhGTDRaWTFCbzdFTmdlM0hNYndR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:44:07.000Z",
-     "score": 3,
-     "themes": [
-      "衛星"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3563",
-   "name": "牧德",
-   "m": "tse",
-   "chg": 9.95,
-   "price": 619,
-   "value": 425253000,
-   "news": [
-    {
-     "title": "【12:43 即時新聞】牧德(3563)亮燈漲停，AI檢測設備題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX19qVm11SnpSWDdBbzZXYWFJVW5RS0ZVVjdqS3dYNnpGY0pYVEtVRXdLUjZUUmw0Ri1hWkhWaGNVWS1udzNxallHRGsyUGxCaVcxY3U5ekoyUkNEM2NHTFBGZk12YVJMZVpuOElVMnNuRWdMeWZyUnVKZDF2WEZmUVdyWTVwMjdodEZpYmVR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:44:02.000Z",
-     "score": 2,
-     "themes": [
-      "設備"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6274",
-   "name": "台燿",
-   "m": "otc",
-   "chg": 9.95,
-   "price": 862,
-   "value": 17402918000,
-   "news": [
-    {
-     "title": "【12:37 即時新聞】台燿(6274)亮燈漲停，高階CCL題材成盤中主軸",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZKQlA1MlBoVklsb1c2SVY1dFFHaFBRd1RfSUZ1aE5vX3J0ZU41a2l1Wk11SlgyTGhpb1NrN2lGbmxlQUx1WmphX2NIU2xVRDVzd1pIRTh1d1hzYXNNVXdIVWdsMzVnbzdqZU52Z3VhZUl3eVBOSkpaQTF5b3d0Q1E3bTN4Qjd5ZGpUSnlB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:37:20.000Z",
-     "score": 2,
-     "themes": [
-      "CCL"
-     ]
-    },
-    {
-     "title": "CCL二哥、三弟千金爭霸！台燿距千元差27.6%，聯茂靠衛星與漲價能否後來居上？",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIblptR2dnQzFPWDluUmp6Um16cmNLY2JfZzRIYnBORS05ZzBIUnAxYVZLRzRqWC1FMlRRcWNRMUIzRURmMndCZUlKVmtIVDJJT3c?oc=5",
-     "source": "蕃新聞",
-     "pub": "2026-12-03T00:00:00.000Z",
-     "score": 0,
-     "themes": [
-      "衛星",
-      "CCL"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6173",
-   "name": "信昌電",
-   "m": "otc",
-   "chg": 9.94,
-   "price": 193.5,
-   "value": 1249816500,
-   "news": [
-    {
-     "title": "被動元件股大漲原因？華新科、信昌電、禾伸堂全漲停，國巨漲逾半根…要買誰好「先看外資風向球」",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTdkX214LWo0QTB1Mmc5Z2c2QmhQUndQOU16N0JLWXVBODJZWnR3bjQtMWdLT09mT1pKLWhHbk1aVXFkdnI2M3dFYnFHTnlaa0l1MWhycV9wVGttU2F2aW52YW1sbWM2RUxCSFNyMGRNQkJza0o5SnpmcnAtNXhRYg?oc=5",
-     "source": "今周刊",
-     "pub": "2026-12-03T04:14:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "被動元件族群強攻！禾伸堂、華新科、信昌電今漲停",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GR3c4NEtFWVRDQXpiaWtnU09OcDVaOUZkSjFPR3YwelhHcnRlT29YcHlxRGFxS2FyNmtjOEtyc0VkMngyM3g4bWg4eGVOQUE?oc=5",
-     "source": "TVBS",
-     "pub": "2026-12-03T02:58:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "【09:14 即時新聞】信昌電(6173)亮燈漲停，AI高階MLCC題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHQ5YlJ1OFY3bFM4c3A1ekg5aWtxbW5GWk8tX3drMnhjX1JaU1F4ZlVLaldlZGVTNmwzMUwxMl9hd0NLQlIxUllYX1JmdmJaNF9pM2JtaVpzWGpzV1oxNUdjd1M1cmJKcExkV01YOGFjSXBGS3MwYjlfZWQzRTMwNzF4OG1OQldqTEZZQTNR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:14:10.000Z",
-     "score": 2,
-     "themes": [
-      "MLCC"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6451",
-   "name": "訊芯-KY",
-   "m": "tse",
-   "chg": 9.94,
-   "price": 254.5,
-   "value": 335176500,
-   "news": [
-    {
-     "title": "【09:46 即時新聞】訊芯-KY(6451)亮燈漲停，AI光通訊與CPO題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmhlOE5hTV82MXBhMjlwNTZBQ1pUTDRBenpJTm11Sk00WGN5WjFMLVFnYy05aXY2aVFYdVJvQnNjNkVuRnBmRGZRWHNOd1FaeW9XekVHUWVnbXFfZUpGVDduTWtTTWNyLUFiS2ZLTVFnMExubXdlZTFaZGpyVEVnNXFmWlpwOFRnMzY5MU5B?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:47:26.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊",
-      "CPO"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2383",
-   "name": "台光電",
-   "m": "tse",
-   "chg": 9.93,
-   "price": 4595,
-   "value": 25001395000,
-   "news": [
-    {
-     "title": "台光電、欣興漲停開趴、南電景碩也逼亮燈…ABF有利多、PCB概念股買誰？法人喊這2檔EPS估增2倍",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnBCWGR0X3BmOXNqWDFrajBpdHpHOUhnenpGYTdQOHA2SWRwUUp6X09HZ2R2VW9SZGdVQXNSeXBnb2hLTHdhbzFlUHROYmtCOG5IZGFDUVBCOVBjcGV1Y1JnXzRlMzVtNVd5YkE2eG8zcUx0UTFfOUo2NjA1N2lZaQ?oc=5",
-     "source": "今周刊",
-     "pub": "2026-12-03T04:52:00.000Z",
-     "score": 3,
-     "themes": [
-      "PCB",
-      "ABF"
-     ]
-    },
-    {
-     "title": "《熱門族群》AI太空紅不讓！昇達科、台光電掛紅燈領飛",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3lpNXJDR2lsWll4dmdSYkppTTI5dkI1RXBfZVROTVVTM2hPenYzdE1IQUprQ1p4dXlYUjVEU2g1MkFQXzRaVE13dUtEY1lFVnhTcFJncDcxNF8taE8zX0xKYUZLOXZJdnZXRGI3cjN0dW85Zy1FcUdNbV9pcEQyNGZpMG53UnEz?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T03:11:00.000Z",
-     "score": 0,
-     "themes": [
-      "熱門"
-     ]
-    },
-    {
-     "title": "焦點股：台光電(2383)高階CCL需求續強，股價彈升挑戰季線",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXFqUEFFVTY5LUlEYW95SmFmSENnVmU1WF9LZGExeDgzRy02Y181cU1OUlIwamRFb00yZ0JXeGJXeGdWai1NNWx5XzJ3THliSDEwNlRsOEZua3locTlwRjJnbkJEU3FWTzRpNUY4LW81MDJqSFBLbEJkZk1MUm1sOXlPOHpLVHl6?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T02:48:00.000Z",
-     "score": 0,
-     "themes": [
-      "CCL"
-     ]
-    },
-    {
-     "title": "低軌衛星升空！「這檔」連6漲58.2%挾台光電漲停 燿華狂噴50.5%、穩懋也攻35%",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vSnFtVk1qWWotek1IbVZsZGVHakZQOTlTQXYwV3lNSFM1X09BNjJHS3dId01PM2J4aUV5eE8tTlRaN0V1b184aER3TQ?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T02:10:00.000Z",
-     "score": 3,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    },
-    {
-     "title": "【09:50 即時新聞】台光電(2383)亮燈漲停，AI高階CCL題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2syd3JyYTdVcnN1ckM5b2l1QllZQS0zUmdoM3JHU1M2Tm9KRmdDdFd5WGNBQ2JuQVN4SGRkU3NmN19EdE9oRXZCand5SzUycTZtVi0xdVNZSWx4cExuMWdDTF9ZWHhOQWtXRWgtbXdYR1RlbnVXd0ptSFNtVHNtbk4teUhOMkwyMHlkUGlB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:50:46.000Z",
-     "score": 2,
-     "themes": [
-      "CCL"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3026",
-   "name": "禾伸堂",
-   "m": "tse",
-   "chg": 9.93,
-   "price": 459.5,
-   "value": 2269930000,
-   "news": [
-    {
-     "title": "被動元件股大漲原因？華新科、信昌電、禾伸堂全漲停，國巨漲逾半根…要買誰好「先看外資風向球」",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTdkX214LWo0QTB1Mmc5Z2c2QmhQUndQOU16N0JLWXVBODJZWnR3bjQtMWdLT09mT1pKLWhHbk1aVXFkdnI2M3dFYnFHTnlaa0l1MWhycV9wVGttU2F2aW52YW1sbWM2RUxCSFNyMGRNQkJza0o5SnpmcnAtNXhRYg?oc=5",
-     "source": "今周刊",
-     "pub": "2026-12-03T04:14:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "《熱門族群》被動元件漲價點火 華新科、禾伸堂等多檔漲停",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzMtdWs5N1p3U1p2aktjRzRWNTZXcjJJdWtCQjB6YVREWXBWeE5NRWt4Q011MnNSblg3aDV4ZFVxcGRGNlhaUkdQWTVIRjVhanFOaHc2bWRBVGhjYmtFWlN4Nm0tYmtfTzJmeDRrWlp1Y215Ny1yX0lldnhWekZ2d3A3SFY5Ujll?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T03:21:00.000Z",
-     "score": 1,
-     "themes": [
-      "被動元件",
-      "熱門"
-     ]
-    },
-    {
-     "title": "【焦點速報】三星電機不降價，MLCC 再掀漲停潮！華新科、禾伸堂鎖死，誰的漲價最有獲利撐腰？",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PU1RybS1teUlmYzR4aV9QeHVGNDRGV3o5azhrcHpGSGRnZHJadG9hcVFGUkdMdnZOMm5NVUhZZWRIaGVzd3o5enJwVjl4LXpPN3lxMnB3TnVVWEdMRHlGVE9Ma25qSURzSXM1cVluV2t3SWVHNDg3dXVycDctUQ?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:16:58.000Z",
-     "score": 1,
-     "themes": [
-      "MLCC"
-     ]
-    },
-    {
-     "title": "被動元件族群強攻！禾伸堂、華新科、信昌電今漲停",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GR3c4NEtFWVRDQXpiaWtnU09OcDVaOUZkSjFPR3YwelhHcnRlT29YcHlxRGFxS2FyNmtjOEtyc0VkMngyM3g4bWg4eGVOQUE?oc=5",
-     "source": "TVBS",
-     "pub": "2026-12-03T02:58:00.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "被動元件賣方市場態勢確立 華新科、禾伸堂、信昌電漲停 國巨戰400元",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nMzg3TWcwWHpCMVFGR0d4dFlycnVTSnpTU1BycV9sT3oyQXRjSTFDSW1LVk1DNTk3Y3FMN3FFNmRJYWtmM2ZFRzlPTjNoLUhuQmd4bGl5bm96SElPTV9BZDlpbVI2eXNGckdEWmRFSnlGVW5wVXhkTGgtcWjSAVZBVV95cUxOQzM3TDA3UWc4bHFpOTM3VVFyaVhRbVVVQnVlY01iQm0wZ1FlalJDSFNqbXdkR0pTR1BDQ2hjeHk0NjF1ZGtoMDAzbE1yZVo1ek9UUzQwUQ?oc=5",
-     "source": "UDN",
-     "pub": "2026-12-03T02:42:10.000Z",
-     "score": 1,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "被動元件續揚！「這檔」拔本週第3根領華新科、禾伸堂、金山電漲停 國巨勁揚6%",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nMDZYcWxLY01hZnRJSV9mbkc4enpEb2hNNG56OXBtNTBrS3ZkY3Y0QXg1bzNGLVBtN0tIVnlPRmc1dmJFZnk4c3c5NA?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T02:28:00.000Z",
-     "score": 1,
-     "themes": [
-      "被動元件"
-     ]
-    },
-    {
-     "title": "法人目標價喊上500元！「半導體設備廠」同列16檔漲停股 禾伸堂、光環都亮燈",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NWWNpV2FPVmo3c2dXLW1CLXNDZ1ZfRThZS1k4Qm4ydkhmNWwwUUZKZk54c25fZlRpYWdyelE5aFdURFF0R0JidnJaYw?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T01:30:00.000Z",
-     "score": 2,
-     "themes": [
-      "半導體設備",
-      "設備"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3455",
-   "name": "由田",
-   "m": "otc",
-   "chg": 9.93,
-   "price": 160.5,
-   "value": 232725000,
-   "news": [
-    {
-     "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sckNFWDNCT0thcF9HUjN2OFliaXdLRlVQSkc5UW5TMVhJRXlLRlJRdkNCcmRIOGh1akNkYVk5SXRUTUNkVGsydmtybEx6NU5UM3JGb0h1dkI?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:30:46.000Z",
-     "score": 2,
-     "themes": [
-      "半導體設備",
-      "設備"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "4577",
-   "name": "達航科技",
-   "m": "otc",
-   "chg": 9.93,
-   "price": 94.1,
-   "value": 58153799.99999999,
-   "news": [
-    {
-     "title": "高階鑽孔設備訂單成長！達航科技買盤點火 今強攻漲停",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUzNpaXh6Y1dRS3RMV2o4c25reEFZMGJfYlJjZ2RNUkhNSUlOZ3FHb1RaeWRVa29CdEk0cmtkMWVEYVEzMEszODJrdDJXTDg?oc=5",
+     "title": "減脂新藥三期臨床報喜！康霈今開盤一度亮燈強攻漲停",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZTBieTMwaUNwOTQ0aFdwTjZsTjVwWmo4SGo4RHowc29MN2tlYUF0b1dxbHN4ZGtkMGhNLUpuTWJUUncwWm9IZE4zRDRJcDQ?oc=5",
      "source": "TVBS新聞",
-     "pub": "2026-12-03T01:58:00.000Z",
+     "pub": "2026-12-04T02:18:00.000Z",
      "score": 3,
      "themes": [
-      "設備"
+      "新藥"
      ]
     }
    ]
   },
   {
-   "code": "4903",
-   "name": "聯光通",
+   "code": "4174",
+   "name": "浩鼎",
    "m": "otc",
-   "chg": 9.93,
-   "price": 44.3,
-   "value": 164707400,
+   "chg": 9.97,
+   "price": 78.3,
+   "value": 241947000,
    "news": [
     {
-     "title": "【11:33 即時新聞】聯光通(4903)亮燈漲停，AI光通訊新產線成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzBIQ3Vnb2xxOEJTaDlUVHNya1JveWFlNGs3NTNsVzJkckxNNEZEc0w2ZU8xSm81WGJZXy1zTGJuOW5ZOWU1WjgzX1JMazJTeFJIRDFSRzA3OXpxLXQyTU9vZUNRWHR5RkhsUWFfUjlMc0UwMU5OQ0NYQkdLNDVidi1jOXZLS3pvVUQyMDVB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:34:03.000Z",
+     "title": "【10:17 即時新聞】浩鼎(4174)亮燈漲停，市場聚焦ADC與肉毒新藥題材",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KTlVsbmRDZHFVNVdrWjRXaUNoMEd0NFdLb281ZzQ3WWEtY0JOeFlmMHc5VFZuOTZPTGg3R3FXdUxpZWZyQmZWZHdIU0tEa2E2NEJLSi16RW0?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T02:18:12.000Z",
      "score": 2,
      "themes": [
-      "光通訊"
+      "新藥"
+     ]
+    },
+    {
+     "title": "【10:17 即時新聞】浩鼎(4174)亮燈漲停，市場聚焦ADC與肉毒新藥題材",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDdSRHVIbHVhS244NU5TYVFFZjhScmNLcGlqaWdRYUdDdVRVR1RXcVJ3S2c2Sm5vMWMwY2d2TWllRHo4eEVYUUp4c2VTR3hPbmVwMklSTlpnODZsa1dxSUpSbG11V1NUSGhNZDlwNGNPZ1JLenVGV1NvOGJ6MUVjNVZ3S3E1MjhzVFVwblpR?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-04T02:18:09.000Z",
+     "score": 2,
+     "themes": [
+      "新藥"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3529",
+   "name": "力旺",
+   "m": "otc",
+   "chg": 9.96,
+   "price": 2595,
+   "value": 692865000,
+   "news": [
+    {
+     "title": "3529 力旺- 量子電腦恐破解加密！ - 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Mb3lhT3VzMzlja0lESjJfQUpPMFVwUGZZamJCSnBfSUdPVm1zX3FUR1BmOGJOMlgxeHE0Y3ZrYnVxLTBlamNiYXJFTnJJUnVrZlNFSEZuYnU?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T06:54:21.000Z",
+     "score": 1,
+     "themes": [
+      "量子"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8234",
+   "name": "新漢",
+   "m": "otc",
+   "chg": 9.94,
+   "price": 58.6,
+   "value": 106241800,
+   "news": [
+    {
+     "title": "8234 新漢- 新漢現在跟資安設備有關- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wV29CcEttX1c3QVlmTnh3NXNXMl9fXzE0bkhIZ19ZSFpzTXV4MFBldE4xanZqRkJwYllLOWdNS3pENjdkX29rbTljNHBUNFkwek5QZ2U5WXM?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T08:08:44.000Z",
+     "score": 0,
+     "themes": [
+      "設備"
      ]
     }
    ]
@@ -786,705 +169,34 @@
    "name": "立端",
    "m": "otc",
    "chg": 9.93,
-   "price": 88.6,
-   "value": 135558000,
+   "price": 97.4,
+   "value": 176099200,
    "news": [
     {
-     "title": "【09:33 即時新聞】立端(6245) 股價攻高近一成，無人機與網安題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUHhSLWE5d0NyVHZVRXUwVjNYdHFOcGVkRnlWSTlKajhrZTN0OG5zWng4NXo1cjhhcVFuWGtFVlJWYUljeUk2NkRVTUh2Q0J4RDF4OE40VDNJLVBMblFFaG1DMkhlOFdJbW8yTERtWGcyLThyTDR6azVlSlM5ck9MR0o3QTY4X08xUlhrYkh3?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:34:08.000Z",
-     "score": 1,
-     "themes": [
-      "無人機"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6727",
-   "name": "亞泰金屬",
-   "m": "otc",
-   "chg": 9.92,
-   "price": 327,
-   "value": 269775000,
-   "news": [
-    {
-     "title": "【09:52 即時新聞】亞泰金屬(6727)亮燈漲停，AI CCL設備訂單能見度受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxEaWVfX3h2N0NkV0JSM1ZSRTdPSHA0OWZWaWtFbnY4eWtvWFA2Qk54Tjh4di10ckFlY1daYlpGQXF6VWpDZ2dNdk5mU05tc3RubHd2MkgtOWdMZ2Z5cEd6WnVwWlNtWUlNZDVqbno2OUd6WkZzVHJObzJram5iVV94MGZKLWctbFlVajRB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:54:06.000Z",
+     "title": "立端搶攻邊緣AI/資安商機，全年營運看俏",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcll5VWItUEVTUGFFa1pMRXR0OU1HbDRpWkUtcjBrUWZnUFhudlRnbFNRZHZCZ1RjWWQ3UnRKMi1kb1o3TmViMGk1Q2FiY25LYjFSb29sdmxZeEhyQ3BUakJqNU9yX0l2RDd1YTRuOXB4NVRyN3diMFRWVG9iVHJvWUx1a0s2WHJ5TUZMV3NjY2lkUW1BOXhzOUFuamg?oc=5",
+     "source": "台視全球資訊網",
+     "pub": "2026-12-04T05:35:49.000Z",
      "score": 2,
      "themes": [
-      "CCL",
-      "設備"
+      "邊緣AI"
      ]
     }
    ]
   },
   {
-   "code": "3081",
-   "name": "聯亞",
+   "code": "6829",
+   "name": "千附精密",
    "m": "otc",
    "chg": 9.91,
-   "price": 1830,
-   "value": 7920240000,
+   "price": 177.5,
+   "value": 79342500,
    "news": [
     {
-     "title": "〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUajlTOEZfd0R5bW5VbXhQZ1NYMGxhZmRlOC1QeU10RmF2Njhfd3Fvak54NGZSZXVmcXBTbHRXMjBBQ1lIMHJrZXRhemZYTk0?oc=5",
-     "source": "鉅亨網",
-     "pub": "2026-12-03T05:16:01.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊",
-      "矽光子"
-     ]
-    },
-    {
-     "title": "【09:54 即時新聞】聯亞(3081)亮燈漲停，AI光通訊題材帶動千金股追價",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakk3dG43b1RpVVhHUXZhamREa3JqYjFzdDdtMDJMVVJEYnBSS3JNS0RRcGtwUldQUDJ1VS1mU0JoRVlyU1lhdk5wSE1LZGlxdkxNdjBBV19Ud0IyN1c5N2xUaHVmRVpfakw1V1o5eEhaYTMxQV9DQzh0V1VIVDl0WEpjdVpYU1VIa1UybkJB?oc=5",
+     "title": "【09:37 即時新聞】千附精密(6829)亮燈漲停，半導體設備零組件題材受關注",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRFdISjJSa0szeHBhYjFHY0ViRURoTXMtY2NSaDlXM3dkQkU4UFV6VUI5eU9rU252Y0d1enVEbDRTU3paTUhBR2lCdVFRWWxCVW9lQ0lIZ1k3OUxiVmpXWUp6c1ZrX1lLMVREeTU3NG9oTEdYdy05LW5mSjQwX1V2RjNRS3BOd1dXby0tdnZB?oc=5",
      "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:57:30.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "1569",
-   "name": "濱川",
-   "m": "otc",
-   "chg": 9.9,
-   "price": 89.9,
-   "value": 548749600,
-   "news": [
-    {
-     "title": "【10:50 即時新聞】濱川(1569)亮燈漲停，盤中資金再度聚焦水冷散熱題材",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzc3bHlLU3ZVLXlrSml1bkNaSGVGWHNvMXZjRFBVeWNQM0FZMGJiUklYVGkxdEM0Wm5GR0I2UFVmLVNZVlJ0Mk5LZlRJVGwxZjV4bVhTNGJjYndWT2t4U0tCSnhqVU9pLXpQc1hUWXQtNVFJemxHWUI4VzEwVm9yeTNpaTdQMjVsZFJxUktR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:50:45.000Z",
-     "score": 2,
-     "themes": [
-      "散熱",
-      "水冷"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6108",
-   "name": "競國",
-   "m": "tse",
-   "chg": 9.9,
-   "price": 38.85,
-   "value": 314296500,
-   "news": [
-    {
-     "title": "【10:03 即時新聞】競國(6108)亮燈漲停，利基型PCB營收動能受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVFiVGJ2MGhWMExkVk9lTkZ4US1JUVNZT0FvM2JZajQ1T1lXZi03RXRGNzFoRE5RN2NWa2lYUU1Nd0JDOUVSN1diNlpKTWVDR2plRVE0YWlwYTg0WEdrSHFIYWppblBJTFR5czB1eS1qWnhmTUgxTlo3a0ljZE1mcThabUNvN09HWVNXekxn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:04:08.000Z",
-     "score": 2,
-     "themes": [
-      "PCB"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2355",
-   "name": "敬鵬",
-   "m": "tse",
-   "chg": 9.89,
-   "price": 76.7,
-   "value": 6426232800,
-   "news": [
-    {
-     "title": "【即時新聞】敬鵬(2355)爆量鎖漲停！這「4檔PCB概念股」大戶狂敲接棒？",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZnZOMV9PX1BheFFIOUNMRHdOU1RjclVGMFRXTTR4MFBFcEtNbDQ3ck01NGtvQnNrUEwxX0FOb3d0MmNoeGdQeVZRemVjdjhTd3dfaFNkeHNySlpXNDhUb0NFM1BwVW5YcFpEQjMyQXYwcF9xR3k2VlRWNWZUX1Btd0JROExnZk1KNjZiMDBJR2Y?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:18:26.000Z",
-     "score": 1,
-     "themes": [
-      "PCB",
-      "4檔PCB"
-     ]
-    },
-    {
-     "title": "【10:07 即時新聞】敬鵬(2355)亮燈漲停，低軌衛星題材帶量續攻",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlNWcExGcktDeWFZTW5BbW9OMDJXdzYycURpdl90cHJZclNLcktvTlJ0cUlKOVBCejdmS1VueGg2YWRyWU9WTjA0THRwc25fSFFPSXdaamo4OElUTmtIOTRYUlFkMEFXd3c3bWM3NXRqMHlubF9EZjVhdlhPVEFsTVZISmZodmE1UGVuQUhB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:07:29.000Z",
-     "score": 3,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    },
-    {
-     "title": "2026低軌衛星概念股有哪些？SpaceX 獲准發射百萬顆衛星，穩懋、華通、敬鵬、昇達科等台灣供應鏈一次看懂",
-     "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxNdGJGcEJFSXIzMl8xVTFVM2pDQzBMWmR5U2xWckVLVzRxc0FmS0VFTHRHTnlZUFVMOVFOTmNRRnZUcHdtcUlVcVRLcEFtdTBoUEtVTkNuTGRPbE40bDZMbC05U2YxcEJkbVE5RVZqOG5QNVJNZXVoRFB2ZmRFOURZd0xYNXp5RC1pT2lDbi1LTXV2VHEtYllleXg3dGVicU9RdjVRVXVQbUNvczJxVVRhbnpDeXBnSUR2aGJ2UWtZU2RyWWw4MEkwWnNDZzUyQ1lIbnNBcHVGWjg1WERGMWoya3VFUmFOUjlzSE1ibTY5bVBGYkVucFlwVnVpUmxMYnlGblJaYk5LeG1oUlk3azNhdTFwLWZSQ2VydkwyTE1XSjFEUVFwcEhtQlNRUWlYcWpCN2hSbk93blR5STNpYmNQSHFXbFdyTlNQWkw1NVNRXzBRcVhWWG5YN0JuNEoxQTJ0aGo5VWVHN1ViN3JpV2h6ekQ4Qkk0bHFrSTZwYkE1M09PZlVoV3g4QW5HZzNlNEZ2aWtlTXh1UlVjODI2aVFDTDlxQ1ljUWVOOGxTcWVFQUNvUnc1R2pqY3dYUGU2RWEwMWtteXJyV25aX0habFBQRVRSV05qNS00ZmlmTFJSa3hQckZpSERDUkxqeXJfZENYR2ZSVjBzU0hrQXVXX0RfN0Q0TkFFbEh5VUVITlpMN2NvM3o0N2RobnF0bEUtVlZfR1o2QTJ6dHBWa1djQzVuZlpaQTRtZ3I5WkhVdDFxYWxxX0ZTZ09ibzNWelRnWHc5VGgzLUNGd1d2dw?oc=5",
-     "source": "永豐金證券",
-     "pub": "2026-12-03T00:46:06.000Z",
-     "score": 0,
-     "themes": [
-      "低軌衛星",
-      "衛星",
-      "26低軌衛星"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6538",
-   "name": "倉和",
-   "m": "otc",
-   "chg": 9.89,
-   "price": 250,
-   "value": 1023250000,
-   "news": [
-    {
-     "title": "【11:43 即時新聞】倉和(6538)亮燈漲停，太陽能網版與AI用電題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHF6TzZnaFRTZ2NUb0V3TU16aDdyM1k5Vktlb05RcTNrVUQ2cjc3bXRkdkFPYkdkUF9Zb1RXUENlcGxRcGtnYkpYZVkyQ3FWYkVXT1ZzMFlrajBXX1RNMWd6eTdYNjBNMWhJaTJLVzUzamRUY21HYVR1eGJsY0dxbGFpVEdlZGhYX25Dd2Z3?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:44:01.000Z",
-     "score": 2,
-     "themes": [
-      "太陽能"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6213",
-   "name": "聯茂",
-   "m": "tse",
-   "chg": 9.88,
-   "price": 567,
-   "value": 13556970000,
-   "news": [
-    {
-     "title": "聯茂受惠衛星大單進補？今再飆漲停1.6萬張買單排隊 分析師這樣看",
-     "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNTEdsS3ZybFJEZ0J1Y09YWjhtLThzTjhNUFk4UkV2aVd0ZHhpYVd5TUZwc3FvU0lld0EwOFliN0F2dUdwVUl2ZjM2NU9tTjJSbEQ3a0gxR3FQMHM3VlZSOE11Y1p2MFA3dXBVQ1JTQlUyaUcxYXJGdC00Qi10clBGZjdfSkUtSWdGdG5wM0h2UjFVLVcxT3Y5aFZfTzU3ZzJyUnkzcGtTcWl4VGFINXB2RnZ0bjR1UGZaTTM3eEg5NThxOXQ3end5YTZsQWhHdU1jeXp0bDgzRXZjajMzaG1Sb2UtVUozT0gxYWFzVTYwc1ljRmt2S21KQWw1VXZtOGVTSU5hWUI2WndRNlFTTFcwdDdLZ084Umx2clBFYmdBSlM0V2luc2lmT2NXOU9hX2lfVHpxaTBuREJneG4wX1hGcy1iT0dWSlBlUkpFZEgxd0c1VVZfd0FRSXV3SzdONDN5OXc5ZXVRNHNpeUFFWVJrMXFIZXA2MUdjb1o3d2VIbFEzRjM3MjRCZ0MtNFpha2xSdHIyd09yVi1IbnQ5UEFDa0dta2RPSjlMR0FJQnEwYw?oc=5",
-     "source": "Yahoo股市",
-     "pub": "2026-12-03T03:27:47.000Z",
-     "score": 2,
-     "themes": [
-      "衛星"
-     ]
-    },
-    {
-     "title": "【即時新聞】聯茂(6213)受惠調價大漲近10%，這「4檔概念股」買盤全面點火！",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84bG9tOUQ2Sm1yVzRFdkdtNXJFMHZZRDRYeGJheTdLTjF4VlRyUndCYmlxUkhZYVBOcjRoODRaRk1lZ0Nsd01CbldhV1NFdlNZM3dNM3htTUo?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:12:38.000Z",
-     "score": 1,
-     "themes": [
-      "4檔"
-     ]
-    },
-    {
-     "title": "【即時新聞】聯茂(6213)受惠調價大漲近10%，這「4檔概念股」買盤全面點火！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVp1M2plREpUTmU2SW5PT3kxMDlDZWJxcThiaXFBd3FHcjFxQWh4VVVtYUpSUHlyWGhQZnQ2NVdVcndFZ0NReDl0V3BkZU8xamY3LWlTWDY5bjJ5a2hHLWdxdzZ0NE56eHdkeVJfOEhka00yN1FhVFdPTjJncmEtYVBDaXVLMm1oUFVHRWZvMkk?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:12:33.000Z",
-     "score": 1,
-     "themes": [
-      "4檔"
-     ]
-    },
-    {
-     "title": "聯茂：低軌衛星大單到手！「太空AI」助攻連兩日強攻",
-     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQVVJUHhyU0lOLWN5bkl4WWk3eVo5d05KbGZETy05SkpaVEJVTWhKV2gxbmpDQ0xMejI5ZEh2ZTkwdjFhUTRPenU1cTA4V0lZanc2bm00ZnZwektvVUFXeE9zY0FwT1RickJpVmtLMGh3VFgxLXk2elB2dUhEMVptRlYtamR1aGo5SXNLUWgxNXBjX0JfcEtGZzVzU2hSaEpJWjYxTlVhRXBhbkw4VWkyUWRwOEtMVlpSQVJUWHB3OWJsSXZ1UHFnVlhFc2RvR0pmV3Bvcmk4bzR6YzgzeHpSOWFIVVNjc0FwSEtKZEQycWlVd2xmRXNtOFJBX1dFZGxtQlF1SElBSDhoREZTS0k5SUJfUENxb1h5aG00MzlnVllSS1ZINFdsc1BybmtRWFZPLXk1U2hJakc2d0doZEE?oc=5",
-     "source": "TEEPR 亮新聞",
-     "pub": "2026-12-03T03:10:37.000Z",
-     "score": 1,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    },
-    {
-     "title": "聯茂(6213) 高階CCL供需吃緊Q3 EPS 8.41元 M9明年上半年小量放量",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqUldjRC11ejA0WDc0SENOZkJYamZTNmk0Q3lWcU1ZR3pjYnJESDBCZndWNklIaE1XTjBuQ2ltekZrTXNNM1NfV2ktWWtjNXg1NXo5eHhOVHY4RnFnemc1M3Q2bFRhcXhHNXlrYVR0bw?oc=5",
-     "source": "理財周刊",
-     "pub": "2026-12-03T02:54:33.000Z",
-     "score": 0,
-     "themes": [
-      "CCL"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6412",
-   "name": "群電",
-   "m": "tse",
-   "chg": 9.88,
-   "price": 55.6,
-   "value": 142725200,
-   "news": [
-    {
-     "title": "群電11月營收24億元，衛星通訊電源量產帶動出貨倍數級跳升-財經焦點情報站",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXlZaWJXc0JibEZNV01yTnpfX095OTh2OTBvNW40MmQ0V0xuM0F6eTJ6X0JyUmRtS1R2TXFMeGNtQnppczl4TFozYml4bllrZGRUS1AxM3E4OWlUSEtHcFNQM0MyRUZGUVBxVlNUcTJWcjZ5TlBiMTRyRXIxYlZtbnVn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T08:23:22.000Z",
-     "score": 2,
-     "themes": [
-      "衛星",
-      "電源"
-     ]
-    },
-    {
-     "title": "△個股：群電(6412)前11月合併營收年減11.61%，衛星通訊電源明年3月大量出貨",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDRkNXlab3NsVEZFYURLWUNDVU9WcU92cEgtSkl2dzVRTUt2VS1veHZlZnFNNEUzbHJGUGk4V3kwYmtrZXk0ZVRFc2h4R040T0h4cEJITUtXYnBKZmtYYXptLW5scFdvVHJ0ajBzMktMM1ljVUVpMlBKZ2RxM3BUNG1UWjZKMUY4?oc=5",
-     "source": "富聯網",
-     "pub": "2026-12-03T06:31:00.000Z",
-     "score": 1,
-     "themes": [
-      "衛星",
-      "電源"
-     ]
-    },
-    {
-     "title": "6282 康舒- 【即時新聞】群電(6412)強攻亮燈漲停！電源族群噴發，這「4檔概念股」大戶搶卡位！ - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzYWRiYVZPdTNDdmdYUUtCQ3VkWm54anNmYTd3R2tVM3Vidll0TDlpWkdaZF9UamFsSXJUc0plOWJrak9uUUMzOXpINnJzM2xVczIwbFFRa3M?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:44:35.000Z",
-     "score": 3,
-     "themes": [
-      "電源",
-      "4檔"
-     ]
-    },
-    {
-     "title": "【即時新聞】群電(6412)強攻亮燈漲停！電源族群噴發，這「4檔概念股」大戶搶卡位！",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzZEZE5kVTQ2b3JvdVpDUElRUmVtTWhxMHk3SXJMUHNKV1NYanZEVEFpN0Y4Qkl6clVRb1NiT2pKR3dWR2VQeEFOVHVFU0g2UXJmMTZ2QWJpRFJvNDB6Z3hzckZHajhTSl9yME5TMGZCR3VQWjJCdG9BSWV0aHBmdE9ZT3dyeDFXVkwxMGlmOS0?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:44:31.000Z",
-     "score": 3,
-     "themes": [
-      "電源",
-      "4檔"
-     ]
-    },
-    {
-     "title": "【11:23 即時新聞】群電(6412)股價走強，低軌衛星通訊電源成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVU0b21jcURPWGh2UjNuNjlhZFZzNkNpVGYwWFZzTGZIVUI1RWJFVnlZdzVXd1JVeFJqN0c3YUlPNlNFa2tUWGQ2cTNPVl9RTkpiQm5KdUV6dmxaTjBfZFFNUXNXWUtOZXVKaFdUakFjYy1tdC1iSTM3WlIxWHdDN2FKZEp3dEdTUWFFdUxn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:24:05.000Z",
-     "score": 0,
-     "themes": [
-      "低軌衛星",
-      "衛星",
-      "電源"
-     ]
-    },
-    {
-     "title": "【11:23 即時新聞】群電(6412)股價走強，低軌衛星通訊電源成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15X1Z1OXR2Vm9FZEhOTXg3d0pEaHlNYmwxbzVwQ1hqaXphTTVFM1NSZjVQY3IwRlhVNUFBZTFBcmozZHVWS2FBV2xGTERraVc2WF9PZnBLZERKclFDQjNqSU5YTS1pWm8?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:24:05.000Z",
-     "score": 0,
-     "themes": [
-      "低軌衛星",
-      "衛星",
-      "電源"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6515",
-   "name": "穎崴",
-   "m": "tse",
-   "chg": 9.88,
-   "price": 4005,
-   "value": 2306880000,
-   "news": [
-    {
-     "title": "6515 穎崴- 穎崴自製探針加速擴產，CPO明年H2拚小量出貨- 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Gem1YQkU2cmlZUkpjbTlBY1NTTUd3Y2FDbFRkRDBNUnd1RzY3LXg4cG41OHNFVnZZSEhqSzFSeDFlTThRQzh6dHRTOWlfdURpQjRWUnhVSFY?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T02:23:01.000Z",
-     "score": 2,
-     "themes": [
-      "CPO"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6834",
-   "name": "天二科技",
-   "m": "tse",
-   "chg": 9.88,
-   "price": 104.5,
-   "value": 266266000,
-   "news": [
-    {
-     "title": "【10:29 即時新聞】天二科技(6834)亮燈漲停，被動元件族群買盤聚焦",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnhXVERWYW82M2YtQ3JlYVJvazVNQXBvNlo5eVRYMHZrOTk2LTIySmg4SGM0MW1jUlRJLTNuNmdqdTVZZmdWUHU0YldNREpJblhqMHhLRGkzNDlUbkM5WW9HRnhJbzY1Uy1lbWlFeU00X2tvSkJURHJZbVA2bWIya3d1bVFCVjNEMmI3dzZR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:30:46.000Z",
-     "score": 2,
-     "themes": [
-      "被動元件"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "m": "tse",
-   "chg": 9.87,
-   "price": 66.8,
-   "value": 1021372000,
-   "news": [
-    {
-     "title": "【12:20 即時新聞】大眾控(3701)股價勁揚近一成，低軌衛星概念成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWU5YSlZvd3h6elZGeFRnOVBPYW9lV21mNjdNcnhUb3VHSGRwRWI2UlpHVzRNZEJ1dVFuWkFZdTFPRUNwSHMyWnJGb3NIYmI5bUdNOUxLa25LZGpkVzlOUlBhSjY5TWt6Vm83ei1jbHZvcWREdWpEbjNSQU16cGVFOFljX29yaU1YQnNOa01B?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:20:43.000Z",
-     "score": 0,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "4979",
-   "name": "華星光",
-   "m": "otc",
-   "chg": 9.87,
-   "price": 334,
-   "value": 2378080000,
-   "news": [
-    {
-     "title": "〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUajlTOEZfd0R5bW5VbXhQZ1NYMGxhZmRlOC1QeU10RmF2Njhfd3Fvak54NGZSZXVmcXBTbHRXMjBBQ1lIMHJrZXRhemZYTk0?oc=5",
-     "source": "鉅亨網",
-     "pub": "2026-12-03T05:16:01.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊",
-      "矽光子"
-     ]
-    },
-    {
-     "title": "〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53UUQxRHBjT0x0VVprQVdkcVpmMFFybVZRemN0U1k3VVBfVnZnN09PNXFBT0FQeTdzQkRQRk5SMnRWMldfUGwtRnl3OGpEU3NNRzd1eHNkX2JDeDVFM3hyb2tkNHpIdw?oc=5",
-     "source": "TradingView",
-     "pub": "2026-12-03T05:16:00.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊",
-      "矽光子"
-     ]
-    },
-    {
-     "title": "矽光子紅通通！「這檔」週拉3根帶聯亞、華星光等5檔漲停 波若威大漲9%",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lODUxeFpZMjBFQjZZdWViN1FpQVVKVU5vTWU4Qm0tdDREMmhOeHA5UGZHc3hoTDZyN29PMzJtN2w0MkRiblRNenVRTQ?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T03:05:00.000Z",
-     "score": 2,
-     "themes": [
-      "矽光子"
-     ]
-    },
-    {
-     "title": "輝達CPO概念股6檔全面飆漲！華星光、聯亞雙雙觸及漲停 成交金額破126億",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ucDVxemRoRTRMQnpNTE9VdEpxVlJJeFdWdklueGVBaFhjWDlWeGlkZnhnd1BiU0VOZjR5cXEzWmZnSm5ybmQ3a3RQQQ?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T02:37:00.000Z",
-     "score": 2,
-     "themes": [
-      "CPO",
-      "輝達",
-      "輝達CPO"
-     ]
-    },
-    {
-     "title": "【10:33 即時新聞】華星光(4979)攻上漲停，AI光通訊題材延燒",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMl9NUVRkb21KWkw2cDV1ejd5SUNsRzJtenRCcW93QS1kTDZEemI5b0x4dmpoWm5XMVNZOTljcmNnQS1UNHdxQy1za2V6aEZrbHdNazJhNDR6RHNyeEtwa2d2Z29iQlU?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T02:34:09.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊"
-     ]
-    },
-    {
-     "title": "【10:33 即時新聞】華星光(4979)攻上漲停，AI光通訊題材延燒",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWG5HNUZ5eFZfc3dtQ29BcmloVzd1QW5RNG9KT3BjNnBfZW1iZWhLX3NndG95TGtDbTJOQThmdWRyNnhFTVppNEpNTGR4dF9mOHhXSGxGMW94c1c5ZXZCY3diOHduc2N6Qi10MnZIcXJ6cmRRNVc0aUYxYndtN0ROSVRNMGpUUUFTZ0tCRmJ3?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:34:08.000Z",
-     "score": 2,
-     "themes": [
-      "光通訊"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "7795",
-   "name": "長廣",
-   "m": "tse",
-   "chg": 9.87,
-   "price": 339.5,
-   "value": 484806000,
-   "news": [
-    {
-     "title": "【12:22 即時新聞】長廣(7795)股價走強，ABF真空壓膜設備題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1VEZzJRVXBJR1prMGlkNVA0MW82SDhiZENhSVFvYlpyYURMeW16cUJnNHgtSUs3d0gwd3M0aV9VckdMVWRtWGE0RlNXLVlGTnQtc3gtNUZseG53VHhxV25xdVpwLXJ3cDI1MnEwV1E1dXBwY0JNLTRZaC1zVFBDSE43N25BeDJVRURSaUln?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:24:03.000Z",
-     "score": 0,
-     "themes": [
-      "ABF",
-      "設備"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "8996",
-   "name": "高力",
-   "m": "tse",
-   "chg": 9.84,
-   "price": 1340,
-   "value": 11210440000,
-   "news": [
-    {
-     "title": "【11:13 即時新聞】高力(8996)攻上漲停，燃料電池與液冷題材持續升溫",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11dFN3NnRNREFJX0Zlbk0tWkdXSVFXaERLZk50MU9KY3lMWkZ4R24tTC1mLUxtNlpXcVJHdzRKVDlmLU5MLTJFNVVSeTV3UTZ1MXFZandTQ0U?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:14:10.000Z",
-     "score": 2,
-     "themes": [
-      "液冷"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2316",
-   "name": "楠梓電",
-   "m": "tse",
-   "chg": 9.8,
-   "price": 134.5,
-   "value": 844391000,
-   "news": [
-    {
-     "title": "PCB同步強漲！「這檔」連6漲52.3%攜聯茂、楠梓電漲停 騰輝、德宏、欣興都大漲7%",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1UExFMWtfbmVsLUpJVzZGSVNELWF0WlNJZURqc1plSUtFZzhLUmc2U0FIVFk5YXJQcWtwQ2RuY1VkR3ppeGhtQzkxcw?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T01:44:00.000Z",
-     "score": 2,
-     "themes": [
-      "PCB"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2301",
-   "name": "光寶科",
-   "m": "tse",
-   "chg": 9.79,
-   "price": 230,
-   "value": 6443450000,
-   "news": [
-    {
-     "title": "【12:00 即時新聞】光寶科(2301)亮燈漲停，AI電源與雲端動能成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHBqNjdRNzZxeloyRWZqVS13VEpIcmdhdk5kTDBYcG81bzZRV3JLS2JKcVhQVVYwd0hwcXdzN2xtUmpPZnN0TVBGSlZMNm1jX3A4dUM4SFVnQnR4SGE0c3NHMlZpMktmd29vS1pTX04za0NBYTJRbFVRSkRfRU1DSGM4bWE4ZDNlT3NMMmlR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:00:43.000Z",
-     "score": 2,
-     "themes": [
-      "電源"
-     ]
-    },
-    {
-     "title": "焦點股》光寶科：先進AI電源點火 帶量大漲",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SQnJuZ3FrZks3aFRyRmNfYnBfX3Y4bmVfMmM4UEo4d2dTUzM5Qm1xR2JUVXVZNk5XNnU4eGw1bHpYTXFsSVdnVmZRSnlEMXNfM1VBZVRhbkRGTHQ2WjRJ0gFkQVVfeXFMTWsxTS1qY29NYTYxb2ZJSUJ0dnJwbWNyUFBpc2hSVlFDNXVKeC1mM3ZxUmMxZ2ppMFA2U0syRlRLRWxaMHNMckVCWnZTSjU4Q1cxVERGc3lzOFNQSDF3c3dWLVlINw?oc=5",
-     "source": "自由財經",
-     "pub": "2026-12-03T03:19:18.000Z",
-     "score": 1,
-     "themes": [
-      "電源"
-     ]
-    },
-    {
-     "title": "輝達電源供應器概念股大爆發！台達電、光寶科雙攻漲停 康舒3天狂飆29%後逆勢重摔",
-     "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQY0NLN2VXNWxyV012OGpFQmU2VExnYUhoWHF6NzYybWp0NThrbmR1ODNWOXNHN04tVDAxQXo0cEJBb1NkOEJKUGxQSmpieFRlQVBmbTVXWGYzVjE0cU1FMVhPTmotRi1TdEY1RGhPUDZWN3BPd0RqLVMtMjhDa3Q3OVJjVVQ4cHA2WmhSS25lQWgyVDF2dDRWRERsZFZwTktmWGwxZEJ4UWthYXhOTkw3NG5iNlJiS3FfczZlNjY5UWFGZjdvWjBrb2RHdDEwMkZzbFdSM1dZeTAtaldlcndnU1RGVTk2SXlwYWtEMks0ZE1SUktLSGtzM2liMzFtTWtWZTV4dTZHZl82QzI5N21FMzVoWlhWbHVWNHNrQzlRbWJPNVBPTko1bGM4OG1UNTBFYkFza1UxWnF0YXVwaHBmTGd1aEs0Y0xjSVFLMVpNcHlWRU12X3J4YXFGdEZyaHNrYkcxTldFRzZxLUlQbUx2YThydTFGZGtzaGNDQ1lqLVlLSlphbFpvempaZXhpQV9JcjJRRDNWcHFiSmV3UE5RcGJNd0ZEMS1McWNsUWlDY1dUdzYzMzE3NjdYTElyakh0NzBSVE5NVzF1eDl2SXN5UGRwRG12YWg5cnBIbzJiSlo0cHk4V3Q0WFlnYWxQM2hz?oc=5",
-     "source": "Yahoo股市",
-     "pub": "2026-12-03T02:53:56.000Z",
-     "score": 3,
-     "themes": [
-      "電源",
-      "輝達",
-      "達電源供應器"
-     ]
-    },
-    {
-     "title": "【12/03 產業即時新聞】碳權族群盤中強彈 7.40%！權值雙雄台達電、光寶科帶頭衝，綠能軟體多點開花",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTRGMnNmTkpHeFVfREk4MDBWTFgzUl9rT1ZPbTM0WmNzNlNISEhBNmozNGFnbjhyT2FkWk90TjhtQmIwZVhEalpCVlJlNnVVSlA5eTBtdjFZbFctTzN5NW96WkJoT3hjZFhNRlFoSzJ3eWg2eG9WemE1OFk0VnJpVzF5bEJrRTBUbnk3bnpB?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T01:30:31.000Z",
-     "score": 0,
-     "themes": [
-      "綠能",
-      "碳權"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3491",
-   "name": "昇達科",
-   "m": "otc",
-   "chg": 9.79,
-   "price": 1795,
-   "value": 7153075000,
-   "news": [
-    {
-     "title": "低軌衛星概念股續熱！昇達科今股價飆、亮燈漲停",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQRXZMNnByWEx5bGhSa2kyNldQY2hiQWtqRV9WTGxvczhBTlNzNjNIOUNiVEVxUjhRMGNTUjFzcnJicXhmQWFxa2lwS3dKdWM?oc=5",
-     "source": "TVBS新聞",
-     "pub": "2026-12-03T04:12:00.000Z",
-     "score": 3,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    },
-    {
-     "title": "3491 昇達科 - 昇達科（3491）的主要低軌衛星（LEO）客戶正全面加速衛星... - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1LUZKR3BhMGoybGlTTk9QMFFmT0NhMV9hSXRRVUstRzlMV1Q2b1JLb1JnMmdGcnlLZk9oNHhhTnFCMDZReE1LX2JnMjhDNS1zVjJidEdRM2Y?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T02:56:47.000Z",
-     "score": 0,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    },
-    {
-     "title": "【10:53 即時新聞】昇達科(3491)亮燈漲停，低軌衛星概念買盤強攻",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnVRVEx1VC1PdnZ4U2J3dVV2UFdmWkF1UVdvc3poXzh4cmxjVWF0dGphMXF2ajZkVUJCWkQtTUpkclU1NU5WbnU1V0J1bWozMC14TEFYWFhZdkFVWGNGUTlOZGdtOW1TMXowU1JXMnE0cTZMcDctVXhTNUsta3F1eWZNX2Q2Z2ZTYzA1c1pR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T02:54:05.000Z",
-     "score": 3,
-     "themes": [
-      "低軌衛星",
-      "衛星"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "m": "tse",
-   "chg": 9.78,
-   "price": 1235,
-   "value": 24496225000,
-   "news": [
-    {
-     "title": "台達電領軍漲停！美系外資看好AI伺服器布局　電源族群5檔亮燈",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yODhfaWRrcEh6b19EcjhFbGNsWjNlVXdISTlNMDJZMndCZ3RrZkowX0tEeHBxUV9zYTBNQ3NsS05OOGJCeGFxaXRmdHpyS2U4MWfSAVBBVV95cUxQYVo2VUpKbDhNdXNmWERyWjdHRjZyYlF4Y0ZjeGtyMF9uZ240cF9weFJPbTVZOVRDMTBmTUtOc21uRDlESm9wU2tsVndvd2N0bg?oc=5",
-     "source": "ETtoday財經雲",
-     "pub": "2026-12-03T06:43:00.000Z",
-     "score": 3,
-     "themes": [
-      "AI伺服器",
-      "伺服器",
-      "電源"
-     ]
-    },
-    {
-     "title": "台達電（2308）做什麼？股價再度攻漲停，能否重回兩千元？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
-     "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNQnhYTXEwQmtJdVliZ2NuWDNTZzRBT01QcXlzSVNBdHZIUWFGUzJnSURkUHJpLTZwYmVUMl8yR3pubmJPckJVOXVleEZ6ci1DNXNVVnVqSXVyX09RdUpobGNNNU5MVUVfWE1SMzZac2piUTJmYXJsNmJFLU9OU01vQ1RBQTctN3J1eGRsVkYwd1d6bGl0Zk41aGFVemo5aVNfUmRGODNOWmJLRktqbVFPQXNuM2NIOHUtYlFJa2tzOUM0eWp5akFJV0YzOENnVkI5T2RNaVUtMHoxTWRfVXIzekcxQldDNjRQb2hsTzIybFN0TjItb2d3WDlLRXNaLXFHeTBGMHNIeUFZZkhkMElLWHZxamJzelhhU3JyUDJCWE9sR1hqZi03N0FiSlpQdU9XZHRtbDBxUHl5QnBLXzhIMHAyOGQ4QTVZOF9KUDZ2OVAzMmgxSUNHckJ3cGJYMzJZV0V6eWMzenJQZHlOWENTQ2M4YlNPYUNpcnJSZGY0eUgxVmdELVpabDdHZDBobS1aRDFvUmxaUDlsRUFud2pTVkJVQTIyZ2YwSElVNGNDRm5tZU9hRm96NHJrRkY2ZVVjMmVaM3RDLU5QUXQ1QUhIMi1zaDRaRjBzR0gyaTEwLTVTV3VLbS1JS1ctNmlqejlSa2FKTVR1SklQRl9IRjRfbTUtVWNZYUVSZWJVemVBa3JQd2t0RlBXOEd2dUJGaHNVZmoxWFVERndNRnMzVkNhNmw2bjQ2aS1JTTdRWkRLVTUybDdESFE2NXk1aVktM3VWalBaUksyNjhfSVdhakR3di1VdDM?oc=5",
-     "source": "永豐金證券",
-     "pub": "2026-12-03T06:40:16.000Z",
-     "score": 2,
-     "themes": [
-      "電源"
-     ]
-    },
-    {
-     "title": "2308 台達電- 💬台達電漲停原因曝光！AI電源散熱引爆行情，高階玻纖布缺貨... - 股市爆料同學會",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EU2ZUXzBSSXctNlZ5bHVlN3l0N0ZfLU5uRDJCOUx6bm52WXlXYXNSbGlkQlRBeml1QTdPelota1RKQTJ2S0xDb1ZaMm5URzZCNkdWcC02VW4?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T06:31:32.000Z",
-     "score": 1,
-     "themes": [
-      "散熱",
-      "電源"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "2457",
-   "name": "飛宏",
-   "m": "tse",
-   "chg": 9.78,
-   "price": 17.4,
-   "value": 50703600,
-   "news": [
-    {
-     "title": "【12:03 即時新聞】飛宏(2457)亮燈漲停，盤面資金聚焦低價電源股",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5MVHpqY3F5XzNEYVNCMUNmaDAwek0wRS1YRTNWUGVqRnVXOEppTG13WUR3NkhteVd3djlwQ0F4czRCRGplT1M5VjdHNmNSaGxuYk1MTzhhQ2hESGlud0JzM0JUTnY5bjl5NmNCOFg3QV9FTHgyc0lDcE9PWTQtWnRSd0JMNTVWUGRfTTRn?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:07:21.000Z",
-     "score": 2,
-     "themes": [
-      "電源"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3234",
-   "name": "光環",
-   "m": "otc",
-   "chg": 9.76,
-   "price": 135,
-   "value": 269190000,
-   "news": [
-    {
-     "title": "【10:59 即時新聞】光環(3234)股價強彈，矽光子題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDc3QkF5dDlRbTg3c05ibFVGc1RpWUdGRkpKTlFfLW5CVnRwRG52c0JwRFJtZVgySG9FR1dFcmxnMEc3bG03RTkwTUV4S0szaWJ3QnhyMmJWdXp5ZE50b0NENk1LRVk4VFZVOHlCRzNLVlZUcG0wQXJ6c1B3emdibFN3bE9NQWdmY080eFN3?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:00:46.000Z",
-     "score": 0,
-     "themes": [
-      "矽光子"
-     ]
-    },
-    {
-     "title": "【10:59 即時新聞】光環(3234)股價強彈，矽光子題材成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fTFB0eFNtcnpObGc0Y0NxdEdrMzFGZTNGRVdYMUlJT2thb0ZTWEMyMUx1enJMTnZSSlZ0NWhTTS1RMGpZYlZTUnJ2WFUtZHF0TW43TVp2UmpaQ1RzdEg1Q2lLYnA0N2M?oc=5",
-     "source": "CMoney",
-     "pub": "2026-12-03T03:00:46.000Z",
-     "score": 0,
-     "themes": [
-      "矽光子"
-     ]
-    },
-    {
-     "title": "法人目標價喊上500元！「半導體設備廠」同列16檔漲停股 禾伸堂、光環都亮燈",
-     "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPaHZEWTJoSG5TY1REandqUHdOS1JhZEtlWnlKdV96Z0J5ZlQ0U0RZM0kzak9NamlqZWdwdUJ3Wk1sT1JrOTVrT2VSNmIyVnc4RDRkTE00S3JHZXF1Ri1jYlNJeVRTaTM1WnZSV3lXWk5XZHc1SGhqOU0talJXOXJseXlFWWZTaHNMTzk2VnMwM2dvYjNfZDNVOFRtUlJyTE5vbGRERC1GUEdkUHJvU1lfZE14bFhqNU5XZ01MY0M5MFhRY1dBSFYyMHdyN21OTDU3NGphRWF6NWNqRWE3dGV3NUp3TDh6MnV3Ml83WVZUWkhpejBLVENRNE1sbF9VaUxwZjJhdGxxV2NxMW1mWmZIRmIyUjZWall0cks0UmtQQTY0YkxZYWNhX2M0OHV6NlRLV1Bhd3R4dzFONzFtLVFleVBCSExDUGpsNGd0cWVCTHl4TTRRMGJILXJVQlMxNjBxaUl5eE1QZlkwNENoNWFLZW9pNm5BQnpwTjVUTmxPZjFzeGsxVHVlUkp5Z1V2dXdYNG9DY1hueVIwaTV0UjVKMFZWUXlJQWt2RFJiRE9vTnBiX0hXbGhR?oc=5",
-     "source": "Yahoo股市",
-     "pub": "2026-12-03T01:41:12.000Z",
+     "pub": "2026-12-04T01:38:07.000Z",
      "score": 2,
      "themes": [
       "半導體設備",
@@ -1494,116 +206,193 @@
    ]
   },
   {
-   "code": "4931",
-   "name": "新盛力",
-   "m": "otc",
-   "chg": 9.73,
-   "price": 163.5,
-   "value": 547561500,
+   "code": "7765",
+   "name": "中華資安",
+   "m": "tse",
+   "chg": 9.89,
+   "price": 405.5,
+   "value": 1582261000,
    "news": [
     {
-     "title": "【12:33 即時新聞】新盛力(4931)股價強漲，市場聚焦BBU成長與營收新高",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONENqTk9yUE1fRmxtRUVZM1NkOFdZQzhXR1pLYUNZVmprYjhRZzhtaVRfekRWX25tX2RHQ3ZSVEtBTVFIbTBBNndvbXdnUE51UEdPUWhZZzZnX0VjU0RzSEVrYUo3eVJwcDQwaTVyZmlYV2hoTGRUSHAyYXZjaU1xTzJUaGpMVXJqYWpVMUpR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:34:00.000Z",
+     "title": "【即時新聞】中華資安(7765)飆近漲停！這「4檔概念股」大單敲進買氣爆發",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNZXp3VjY4dTZLcTVDTDFtSl9aME1vUk9mbzBfejg3a0hlbzRhNWZwY05TTkc1Tzh6RFhhNDFoakc0WFAzSkRUemJZYTJXbmZPbWZxbmJVLWRnRjBRSEFuMHZpbmlUZ2s?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T03:35:29.000Z",
      "score": 2,
      "themes": [
-      "BBU"
+      "4檔"
      ]
     },
     {
-     "title": "輝達BBU概念股5檔全紅！新盛力大漲近7%收復昨失土 順達、AES-KY雙雙站回整數關卡",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLZzk3NENiNlBpaU5PdHVUMWJ3TVNiSFkzOFA4Zl9MdVYzUVVpaW4zUjBjX1dJWEFRaThSZEp6emRSQWEtRHJXMDZuUQ?oc=5",
-     "source": "FTNN新聞",
-     "pub": "2026-12-03T03:22:00.000Z",
+     "title": "【即時新聞】中華資安(7765)飆近漲停！這「4檔概念股」大單敲進買氣爆發",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalY5REh1cmExZDJtdjFtNGFDaDIwM1ZTejA4VG00QnZwdUItbzYwVm15OE9pZ2JtdEVFWTFOUEl0YVFUaWhVZnRfWmpvRmh3Nmt1TmRPX0o1b0dCNnZjMG5STHVBMlZEdDV0RFMybEZlY1BrUDNPcDBLMThISzlXSkJFNjhiUzdiYVBLdHhFdXE?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-04T03:35:28.000Z",
+     "score": 2,
+     "themes": [
+      "4檔"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6614",
+   "name": "資拓宏宇",
+   "m": "tse",
+   "chg": 9.85,
+   "price": 60.2,
+   "value": 264157600.00000003,
+   "news": [
+    {
+     "title": "2471 資通- 資服族群領漲，資通續亮燈，資拓宏宇一字漲停- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTjAtS1BKWUQ5NThJdC01c0dEeDFzUTNtQ2MxVDNIUWNYLTcxZWN6Zk1pRDFsRGdkaDVMbGZCR1lRRW5udnNrNUZwSUQ0YjVMbEYyRUtmRUw?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T02:03:12.000Z",
+     "score": 2,
+     "themes": [
+      "資服"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "m": "tse",
+   "chg": 9.84,
+   "price": 134,
+   "value": 548596000,
+   "news": [
+    {
+     "title": "6416 瑞祺電通- PQC 量子防禦商機2027 年啟動硬體換機潮，台灣半導體與網通供應鏈受惠股- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tV3ZNSlAwRmxHMUpvMWxSaDE0SDZqSVNiVENZeUJWZjhxY3Vla04ySjdQdzEtUXRtUVpvbHpPZEk3cEhDdXpzWHRtLThVbWo5U09IOHhEN1g?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T02:43:53.000Z",
+     "score": 0,
+     "themes": [
+      "量子",
+      "網通"
+     ]
+    },
+    {
+     "title": "【10:29 即時新聞】瑞祺電通(6416)亮燈漲停，資安網通題材續吸金",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1pqMjA1SnpQTVo1QzdhdmhPekRaa0hxNmRTVlhleUZOQklJck5ZbDNfMWpDeVJuQzNxbEl3OTJabFVQNUt3R2oyZ0lOWVM3OF9XdjFmSzM0akZkd0tseWttOTVfeDFINXZzRHBNY0FDQzdIZ3Q1X3g4c0ZDWGd5azF5VDNsbWZuY1QwV2l3?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-04T02:31:23.000Z",
+     "score": 2,
+     "themes": [
+      "網通"
+     ]
+    },
+    {
+     "title": "《熱門族群》資安需求點火 立端、瑞祺電通雙飆漲停",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnlsVDJpaGZ6MVNHcndYN0dhZjNMS0dIZzVPV3U5N3R2X2x4WnpGRm96UnBqQ0RBTzl6UVJ1dTgzYm5qdTBfZlBWQzJPVmVqZzBkc1JCaUg3LWE3TnRUYVJhMlhvOURVWFA3NWhheXVOaGNkUUZ4NmxUUTBhMlBEUF9EeEVPMHow?oc=5",
+     "source": "富聯網",
+     "pub": "2026-12-04T01:49:00.000Z",
+     "score": 2,
+     "themes": [
+      "熱門"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6901",
+   "name": "鑽石投資",
+   "m": "tse",
+   "chg": 9.84,
+   "price": 13.4,
+   "value": 17607600.000000004,
+   "news": [
+    {
+     "title": "盤中速報 - 鑽石生技(6901)股價拉至漲停，漲停價13.4元，成交372張",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtTmE0SnJTeXpYU2w2cklqcWhoR0VGMndDRDBaWmIwbEJKeWxPaU9KTnNLVm9yS09hX0tEanhnM0tjY1AwakpBdHJVNklEMDctOVFRZG1KTkxNLVJEYks1eV9DbEI?oc=5",
+     "source": "TradingView",
+     "pub": "2026-12-04T02:06:34.000Z",
      "score": 1,
      "themes": [
-      "BBU",
-      "輝達",
-      "輝達BBU"
+      "生技"
      ]
-    }
-   ]
-  },
-  {
-   "code": "3055",
-   "name": "蔚華科",
-   "m": "tse",
-   "chg": 9.61,
-   "price": 125.5,
-   "value": 121233000,
-   "news": [
+    },
     {
-     "title": "【13:13 即時新聞】蔚華科(3055)股價走強，玻璃基板檢測題材受關注",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeV9EYWZkV3pldlQ5RmV4WlhWYzFFaTRuNVFmX0g1bkVVMHg4ZU1VQzJYOEFrNGxQR0hVUGM3R1pSWDYwN0E5dGtMMUdNLVZTNnF0Ny1VQkI5Rk9oc2tNWHJWYkF5d2QzVUs4VVMxRUUtNVJEa0l4SlcyV2o5LXpqUzRORDZKU0cwV2VrcjNR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T05:13:59.000Z",
-     "score": 0,
-     "themes": [
-      "玻璃基板"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "3605",
-   "name": "宏致",
-   "m": "tse",
-   "chg": 9.61,
-   "price": 125.5,
-   "value": 3329891500,
-   "news": [
-    {
-     "title": "【12:05 即時新聞】宏致(3605)盤中走強，市場聚焦BE電源線與高速連接器題材",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ09vd2Z5c0lyYlhUX0U1MURDMWtaNmFwd1phdHVqWkZEQkhVb2ZBLXZYenNMbG9HYmZVcmlBVGotR0QxaFR1cGZpYy1OUDdaVldFd05Oakd6UnVRekJoem9YQTlKbHlCeEpJMjhIWDBoa21nbXU4aFlHSTBBd2ZXYW5LTHl5cUlNVk04Z2RR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T04:14:04.000Z",
-     "score": 0,
-     "themes": [
-      "連接器",
-      "電源"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "6442",
-   "name": "光聖",
-   "m": "tse",
-   "chg": 9.59,
-   "price": 1200,
-   "value": 3061200000,
-   "news": [
-    {
-     "title": "【13:17 即時新聞】光聖(6442)強攻逾9% 聚焦AI光通訊與CPO題材",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGhqV1JxV1NjYkotblowZWMwbWJ0emN1NnJ4WGJwWkYyU05TTjZzVUxhVHA1TlFJVDF4TlZsSkZrYUo1N0tOc3JBMXAxOEJkeXBKZVRHb0wwdzV6RlYwU3kyNkhsYXlLdDc1alE4S19vVUhMZ01HVEFscXlTUUtTdlpBb3RCeXFULV9YZW9n?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T05:17:19.000Z",
+     "title": "盤中速報 - 鑽石生技(6901)股價拉至漲停，漲停價13.4元，成交372張",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14TzYtY1p4ZkhyRUNCNWtGTlRYdTlFRnhxTkFIQXI4LUpDdHk2RDFnSkh4SXZpUW54QnliLUVaQ2xUU3d2eEc4YUFJVXREeXlYd1dKMm5ZV2RVZWRrV0FhSl9LQU4wdw?oc=5",
+     "source": "TradingView",
+     "pub": "2026-12-04T01:00:00.000Z",
      "score": 1,
      "themes": [
-      "光通訊",
-      "CPO"
+      "生技"
      ]
     }
    ]
   },
   {
-   "code": "4764",
-   "name": "雙鍵",
+   "code": "2312",
+   "name": "金寶",
    "m": "tse",
-   "chg": 9.57,
-   "price": 103,
-   "value": 69319000,
+   "chg": 9.83,
+   "price": 28.5,
+   "value": 1038996000,
    "news": [
     {
-     "title": "【11:19 即時新聞】雙鍵(4764) 股價走強，5G/6G 電子材料成盤中焦點",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1Joa0lwMVBtRWFVNzRVdzJzWlFyQ0dsbHlGV1d2cnh5TXJ6V3hGWHcxUEpmeGE3eWpwRUxjSkZURmRMWGR6Q2NXcUtoUU1jbDMzSDRwNHNkQjVCZXdZTHVTbTlsTS1hTlJ2aklkWjNKMUZwQVBBVHktUnY4anZucEUwWE8xR3BSVExCZ1NR?oc=5",
-     "source": "CMoney投資網誌",
-     "pub": "2026-12-03T03:20:46.000Z",
+     "title": "2312 金寶 - 🥰籌碼火熱股；金寶聯茂合勤控禾伸堂華星光華電網騰輝新唐驊宏- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrQnhYMWpjYVRoRGlsNmlKbWhlV2VBRVE2UkZWZmprYm4zOEx6aDB4QmVrcXE1aE01TERZeERuS0thckhUMExjdWsxemI0aTl0eURZRTc1MTU?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T06:21:10.000Z",
      "score": 0,
      "themes": [
-      "5G",
-      "6G"
+      "電網"
+     ]
+    },
+    {
+     "title": "【即時新聞】金寶(2312)法說報喜飆漲停，這「3檔概念股」卻反遭資金調節？",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTNzNEpROE9lbjlHREl6MGZOa1ZfY2dWNlVOZ2YwUGV2NC1PdTdON0FUMV8ybjFXaWp0VEJlbWdTVnJ4b1FZUHBxalVvX2s5MjhkWlF2eWs3a2FOZzBVZ0Q4S1JCelBsTm5rV0tNTldZNUlpckdDdUVPM192dW1lQnhWQjR3TWlxeU5HTEFSQWk?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-04T03:04:35.000Z",
+     "score": 3,
+     "themes": [
+      "3檔"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3029",
+   "name": "零壹",
+   "m": "tse",
+   "chg": 9.78,
+   "price": 151.5,
+   "value": 2255986500,
+   "news": [
+    {
+     "title": "3029 零壹- 12/04漲停速報｜資安股全面噴出後量子密碼成新主線- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EY3NCZWdaWFZ5UUFRUWZ4V01IX2gyM25NLXFocUZ3cEFNZGh3eWVLbnpGekVPZW5FSXVLRFBrYzlrLTdqNU5TTWxOcWp6eEdBUjNPN0NmeW8?oc=5",
+     "source": "CMoney",
+     "pub": "2026-12-04T09:09:05.000Z",
+     "score": 2,
+     "themes": [
+      "量子"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8054",
+   "name": "安國",
+   "m": "otc",
+   "chg": 9.09,
+   "price": 68.4,
+   "value": 214776000.00000003,
+   "news": [
+    {
+     "title": "【09:47 即時新聞】安國(8054)亮燈漲停，盤中聚焦ASIC與AI晶片題材",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHgzODFlMXh2OGlzaU9Pb1hHcEw4TVRZcHhrR3hwSjlUcTc5V1licm1OdVpWRVhLdEtuemxSeEZscEFlcUpobDJId2loMG9ZbWpNX2xzdVZRZGRNRGlMdmxVcE9LT2VIU3R1Tk1vZy1VZEpJeHA5XzNiUFJOZDRFSGJxclpFTm9iTWZTMXhR?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-04T01:48:09.000Z",
+     "score": 2,
+     "themes": [
+      "ASIC",
+      "SiC"
      ]
     }
    ]
