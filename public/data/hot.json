@@ -1,25 +1,24 @@
 {
- "date": "2026-12-15",
- "scanTime": "11:29",
+ "date": "2026-12-16",
+ "scanTime": "11:09",
  "total9": 7,
  "items": [
   {
-   "code": "6418",
-   "name": "詠昇",
+   "code": "3297",
+   "name": "杭特",
    "m": "otc",
-   "chg": 9.87,
-   "price": 38.4,
-   "value": 18278399.999999996,
+   "chg": 9.15,
+   "price": 32.8,
+   "value": 72783200,
    "news": [
     {
-     "title": "軍購大單讓無人機概念股向前衝！世紀＊、詠昇衝漲停雷虎、亞航、系微、中光電齊噴發- 證券",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeGtpclpOdlNmWWE5VGZuOW05R3JKSjJmY3hOM1BtLXh1em5RYzRrR2ZGM29ScDdRYS1KNzZuVUZrLW5NNVJ4eURtUzNLTHd5OHM1azVwVUpvOFd5Y3BN?oc=5",
-     "source": "工商時報",
-     "pub": "2026-12-15T02:59:00.000Z",
-     "score": 2,
+     "title": "【09:39 即時新聞】杭特(3297)股價走強，光電安控族群題材升溫",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMU85aWNUWnpGOGx6M2lsTWdiaE9GRGs4X29pM3E4RVJKY2dUNDVMTkljbm5RRGk1TG51UmZ2TUR1akdudl9pd1ktaE9VeFRjNnpaQzZtV3RZdXZvcWJ5U21rNWdBSTRpVkEzSHE0cXFQRmNYYThRbUZ4bEV0dFFVRVl5b2xvem81NnhCQTFB?oc=5",
+     "source": "CMoney投資網誌",
+     "pub": "2026-12-16T01:40:14.000Z",
+     "score": 0,
      "themes": [
-      "無人機",
-      "大單讓無人機"
+      "光電安控"
      ]
     }
    ]
