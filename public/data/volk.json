@@ -2,7 +2,8 @@
  "date": "2026-12-16",
  "prevDate": "2026-12-15",
  "scans": [
-  "09:26"
+  "09:26",
+  "23:42"
  ],
  "items": [
   {
@@ -12,10 +13,11 @@
    "prevChg": 9.91,
    "prevVol": 2818,
    "prevClose": 127.5,
-   "vol": 12117,
-   "price": 126.5,
-   "chg": -0.78,
-   "at": "09:26"
+   "vol": 27680,
+   "price": 124.5,
+   "chg": -2.35,
+   "at": "09:26",
+   "lastCheck": "23:42"
   },
   {
    "code": "6418",
@@ -24,22 +26,11 @@
    "prevChg": 9.87,
    "prevVol": 526,
    "prevClose": 38.4,
-   "vol": 2216,
-   "price": 40.3,
-   "chg": 4.95,
-   "at": "09:26"
-  },
-  {
-   "code": "2630",
-   "m": "tse",
-   "name": "亞航",
-   "prevChg": 9.9,
-   "prevVol": 2049,
-   "prevClose": 32.2,
-   "vol": 6291,
-   "price": 31.7,
-   "chg": -1.55,
-   "at": "09:26"
+   "vol": 4781,
+   "price": 42.2,
+   "chg": 9.9,
+   "at": "09:26",
+   "lastCheck": "23:42"
   },
   {
    "code": "6277",
@@ -48,34 +39,11 @@
    "prevChg": 9.88,
    "prevVol": 648,
    "prevClose": 74.5,
-   "vol": 1880,
-   "price": 73.9,
-   "chg": -0.81,
-   "at": "09:26"
-  },
-  {
-   "code": "6241",
-   "m": "otc",
-   "name": "鑫永洋",
-   "prevChg": 9.95,
-   "prevVol": 810,
-   "prevClose": 21,
-   "vol": 2301,
-   "price": 22.65,
-   "chg": 7.86,
-   "at": "09:26"
-  },
-  {
-   "code": "3718",
-   "m": "otc",
-   "name": "中光電投控",
-   "prevChg": 9.94,
-   "prevVol": 2945,
-   "prevClose": 45.9,
-   "vol": 5852,
-   "price": 44.45,
-   "chg": -3.16,
-   "at": "09:26"
+   "vol": 5019,
+   "price": 73,
+   "chg": -2.01,
+   "at": "09:26",
+   "lastCheck": "23:42"
   },
   {
    "code": "7819",
@@ -84,10 +52,37 @@
    "prevChg": 9.9,
    "prevVol": 235,
    "prevClose": 37.2,
-   "vol": 410,
-   "price": 38.2,
-   "chg": 2.69,
-   "at": "09:26"
+   "vol": 1396,
+   "price": 37.5,
+   "chg": 0.81,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "2630",
+   "m": "tse",
+   "name": "亞航",
+   "prevChg": 9.9,
+   "prevVol": 2049,
+   "prevClose": 32.2,
+   "vol": 12147,
+   "price": 30.65,
+   "chg": -4.81,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "6241",
+   "m": "otc",
+   "name": "鑫永洋",
+   "prevChg": 9.95,
+   "prevVol": 810,
+   "prevClose": 21,
+   "vol": 3892,
+   "price": 23.1,
+   "chg": 10,
+   "at": "09:26",
+   "lastCheck": "23:42"
   },
   {
    "code": "6910",
@@ -96,10 +91,60 @@
    "prevChg": 9.91,
    "prevVol": 69,
    "prevClose": 23.85,
-   "vol": 93,
-   "price": 24.55,
-   "chg": 2.94,
-   "at": "09:26"
+   "vol": 330,
+   "price": 26.2,
+   "chg": 9.85,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "3718",
+   "m": "otc",
+   "name": "中光電投控",
+   "prevChg": 9.94,
+   "prevVol": 2945,
+   "prevClose": 45.9,
+   "vol": 11336,
+   "price": 44.3,
+   "chg": -3.49,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "6221",
+   "m": "otc",
+   "name": "晉泰",
+   "prevChg": 9.99,
+   "prevVol": 8711,
+   "prevClose": 50.1,
+   "vol": 32927,
+   "price": 49.2,
+   "chg": -1.8,
+   "at": "23:42"
+  },
+  {
+   "code": "3297",
+   "m": "otc",
+   "name": "杭特",
+   "prevChg": 9.87,
+   "prevVol": 963,
+   "prevClose": 30.05,
+   "vol": 3117,
+   "price": 28,
+   "chg": -6.82,
+   "at": "23:42"
+  },
+  {
+   "code": "5212",
+   "m": "otc",
+   "name": "凌網",
+   "prevChg": 9.98,
+   "prevVol": 986,
+   "prevClose": 56.2,
+   "vol": 2528,
+   "price": 52,
+   "chg": -7.47,
+   "at": "23:42"
   },
   {
    "code": "5314",
@@ -108,10 +153,23 @@
    "prevChg": 9.85,
    "prevVol": 46103,
    "prevClose": 21.75,
-   "vol": 61630,
-   "price": 21.5,
-   "chg": -1.15,
-   "at": "09:26"
+   "vol": 117540,
+   "price": 20.95,
+   "chg": -3.68,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "6925",
+   "m": "otc",
+   "name": "意藍",
+   "prevChg": 9.91,
+   "prevVol": 5338,
+   "prevClose": 116.5,
+   "vol": 12869,
+   "price": 117,
+   "chg": 0.43,
+   "at": "23:42"
   },
   {
    "code": "7402",
@@ -120,10 +178,47 @@
    "prevChg": 9.92,
    "prevVol": 894,
    "prevClose": 72,
-   "vol": 1107,
-   "price": 66.4,
-   "chg": -7.78,
-   "at": "09:26"
+   "vol": 2011,
+   "price": 67.9,
+   "chg": -5.69,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "3149",
+   "m": "tse",
+   "name": "正達",
+   "prevChg": 9.86,
+   "prevVol": 13938,
+   "prevClose": 64.6,
+   "vol": 29913,
+   "price": 62.5,
+   "chg": -3.25,
+   "at": "23:42"
+  },
+  {
+   "code": "6142",
+   "m": "tse",
+   "name": "友勁",
+   "prevChg": 9.87,
+   "prevVol": 966,
+   "prevClose": 7.68,
+   "vol": 2037,
+   "price": 8.44,
+   "chg": 9.9,
+   "at": "23:42"
+  },
+  {
+   "code": "6874",
+   "m": "otc",
+   "name": "倍力",
+   "prevChg": 9.91,
+   "prevVol": 1753,
+   "prevClose": 83.2,
+   "vol": 3684,
+   "price": 84.6,
+   "chg": 1.68,
+   "at": "23:42"
   },
   {
    "code": "6763",
@@ -132,10 +227,179 @@
    "prevChg": 9.85,
    "prevVol": 717,
    "prevClose": 34,
-   "vol": 795,
-   "price": 32.4,
-   "chg": -4.71,
-   "at": "09:26"
+   "vol": 1408,
+   "price": 32.95,
+   "chg": -3.09,
+   "at": "09:26",
+   "lastCheck": "23:42"
+  },
+  {
+   "code": "6811",
+   "m": "otc",
+   "name": "宏碁資訊",
+   "prevChg": 9.96,
+   "prevVol": 3022,
+   "prevClose": 276,
+   "vol": 5133,
+   "price": 260,
+   "chg": -5.8,
+   "at": "23:42"
+  },
+  {
+   "code": "2471",
+   "m": "tse",
+   "name": "資通",
+   "prevChg": 9.93,
+   "prevVol": 27873,
+   "prevClose": 91.9,
+   "vol": 42549,
+   "price": 101,
+   "chg": 9.9,
+   "at": "23:42"
+  },
+  {
+   "code": "8045",
+   "m": "tse",
+   "name": "達運光電",
+   "prevChg": 10,
+   "prevVol": 711,
+   "prevClose": 44,
+   "vol": 1063,
+   "price": 42.3,
+   "chg": -3.86,
+   "at": "23:42"
+  },
+  {
+   "code": "6751",
+   "m": "otc",
+   "name": "智聯服務",
+   "prevChg": 9.89,
+   "prevVol": 2080,
+   "prevClose": 76.7,
+   "vol": 3085,
+   "price": 72.7,
+   "chg": -5.22,
+   "at": "23:42"
+  },
+  {
+   "code": "6614",
+   "m": "tse",
+   "name": "資拓宏宇",
+   "prevChg": 9.93,
+   "prevVol": 17537,
+   "prevClose": 67.5,
+   "vol": 25353,
+   "price": 74.2,
+   "chg": 9.93,
+   "at": "23:42"
+  },
+  {
+   "code": "6829",
+   "m": "otc",
+   "name": "千附精密",
+   "prevChg": 9.03,
+   "prevVol": 1646,
+   "prevClose": 169,
+   "vol": 2286,
+   "price": 164.5,
+   "chg": -2.66,
+   "at": "23:42"
+  },
+  {
+   "code": "2429",
+   "m": "tse",
+   "name": "銘旺科",
+   "prevChg": 9.93,
+   "prevVol": 349,
+   "prevClose": 24.35,
+   "vol": 460,
+   "price": 23.2,
+   "chg": -4.72,
+   "at": "23:42"
+  },
+  {
+   "code": "6218",
+   "m": "otc",
+   "name": "豪勉",
+   "prevChg": 9.91,
+   "prevVol": 2878,
+   "prevClose": 34.95,
+   "vol": 3696,
+   "price": 32.9,
+   "chg": -5.87,
+   "at": "23:42"
+  },
+  {
+   "code": "4924",
+   "m": "otc",
+   "name": "欣厚-KY",
+   "prevChg": 9.78,
+   "prevVol": 578,
+   "prevClose": 15.15,
+   "vol": 666,
+   "price": 16.65,
+   "chg": 9.9,
+   "at": "23:42"
+  },
+  {
+   "code": "7547",
+   "m": "otc",
+   "name": "碩網",
+   "prevChg": 9.85,
+   "prevVol": 418,
+   "prevClose": 54.1,
+   "vol": 478,
+   "price": 54,
+   "chg": -0.18,
+   "at": "23:42"
+  },
+  {
+   "code": "2374",
+   "m": "tse",
+   "name": "佳能",
+   "prevChg": 9.95,
+   "prevVol": 17163,
+   "prevClose": 54.7,
+   "vol": 18415,
+   "price": 53.8,
+   "chg": -1.65,
+   "at": "23:42"
+  },
+  {
+   "code": "3025",
+   "m": "tse",
+   "name": "星通",
+   "prevChg": 9.19,
+   "prevVol": 1382,
+   "prevClose": 50.5,
+   "vol": 1431,
+   "price": 51,
+   "chg": 0.99,
+   "at": "23:42"
+  },
+  {
+   "code": "8099",
+   "m": "otc",
+   "name": "大世科",
+   "prevChg": 9.77,
+   "prevVol": 4228,
+   "prevClose": 191,
+   "vol": 4327,
+   "price": 180.5,
+   "chg": -5.5,
+   "at": "23:42"
+  },
+  {
+   "code": "6697",
+   "m": "otc",
+   "name": "東捷資訊",
+   "prevChg": 9.98,
+   "prevVol": 12784,
+   "prevClose": 63.9,
+   "vol": 13006,
+   "price": 63.8,
+   "chg": -0.16,
+   "at": "23:42"
   }
  ]
 }
